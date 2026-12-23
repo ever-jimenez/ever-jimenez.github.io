@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ever Jiménez · Edición audiovisual, publicidad, diseño y contenido</title>
+<link rel="canonical" href="https://ever-jimenez.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portafolio de Ever Jiménez, editor de video, publicidad y diseño en Costa Rica. Trabajos para clientes y muestras de video, animación 3D, anuncios, afiches, impresos y empaques, ordenados por tipo.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="preload" href="./assets/archivo-var.DAEo9az1.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="es_CR">
+<meta property="og:title" content="Ever Jiménez · Edición audiovisual, publicidad, diseño y contenido">
+<meta property="og:description" content="Portafolio de Ever Jiménez, editor de video, publicidad y diseño en Costa Rica. Trabajos para clientes y muestras de video, animación 3D, anuncios, afiches, impresos y empaques, ordenados por tipo.">
+<meta property="og:url" content="https://ever-jimenez.github.io/">
+<meta property="og:image" content="https://ever-jimenez.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Ever Jiménez", "jobTitle": "Editor de video, publicidad y diseño", "description": "Portafolio de Ever Jiménez, editor de video, publicidad y diseño en Costa Rica. Trabajos para clientes y muestras de video, animación 3D, anuncios, afiches, impresos y empaques, ordenados por tipo.", "address": {"@type": "PostalAddress", "addressCountry": "CR"}, "knowsAbout": ["Edición de video", "Animación 2D y 3D", "Publicidad para redes sociales", "Diseño gráfico", "Diseño de sonido"], "url": "https://ever-jimenez.github.io/", "image": "https://ever-jimenez.github.io/og.jpg"}, "url": "https://ever-jimenez.github.io/"}</script>
+<style>
+@font-face{font-family:Archivo;src:url(./assets/archivo-var.DAEo9az1.woff2) format("woff2");font-weight:300 800;font-stretch:62% 100%;font-display:swap}
+:root{
+  --negro:#0b0b0c; --noche:#17171a; --raya:#2c2c31; --humo:#a9a9b0;
+  --papel:#f3f2ee; --blanco:#fff; --tinta:#0b0b0c; --gris:#5a5955; --borde:#d9d7d0;
+  --rojo:#ff3b30; --rojo-texto:#c4170d;
+  --lado:clamp(16px,4vw,56px); --ancho:1440px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overscroll-behavior-x:none;-webkit-text-size-adjust:100%}
+body{background:var(--papel);color:var(--tinta);font:400 17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-wrap:break-word}
+img,video,canvas{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
+.dentro{max-width:var(--ancho);margin-inline:auto;padding-inline:var(--lado)}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+h1,h2,h3{font-weight:750;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,80px)}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:25px;font-weight:650;font-size:17px;text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s}
+.boton.rojo{background:var(--rojo);color:var(--tinta)}
+.boton.claro{background:var(--blanco);color:var(--tinta)}
+.boton.negro{background:var(--tinta);color:var(--blanco)}
+.boton.borde{box-shadow:inset 0 0 0 2px currentColor}
+@media (hover:hover){.boton.rojo:hover{background:#ff6a61}.boton.claro:hover{background:#dcdcdf}.boton.negro:hover{background:#38383d}.boton.borde:hover{background:rgba(128,128,128,.22)}}
+
+/* cabecera */
+.tope{background:var(--negro);color:var(--blanco)}
+.tope .dentro{display:flex;align-items:center;gap:6px;height:64px}
+.tope .marca{font-weight:700;font-size:19px;letter-spacing:-.02em;text-decoration:none;margin-right:auto;white-space:nowrap;display:flex;align-items:center;height:44px}
+/* arriba el nombre ya está en grande */
+.marca{transition:opacity .2s,visibility .2s}
+.tope.arriba .marca{opacity:0;visibility:hidden}
+.tope nav{display:flex}
+.tope nav a{display:flex;align-items:center;height:44px;padding:0 14px;text-decoration:none;font-size:16px;color:#dedee2;border-radius:8px}
+.tope .boton{min-height:44px;padding:0 20px;font-size:16px;margin-left:8px}
+@media (hover:hover){.tope nav a:hover{color:#fff;background:var(--noche)}}
+@media (min-width:1000px){.tope{position:sticky;top:0;z-index:30}}
+@media (max-width:999px){.tope .marca{display:none}.tope nav{margin:0 auto 0 -14px}}
+@media (max-width:760px){.tope .dentro{height:58px}.tope nav a:not(.fijo){display:none}}
+
+/* mesa de edición */
+.mesa{background:var(--negro);color:var(--blanco);padding-block:clamp(8px,1.6vw,26px) clamp(28px,3.4vw,52px)}
+.mesa-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,3.4vw,56px);align-items:end}
+.quien h1{font-size:clamp(54px,7.1vw,112px);line-height:.86;font-weight:800;letter-spacing:-.05em}
+.quien h1 span{display:block}
+.rol{font-size:clamp(20px,1.75vw,27px);line-height:1.22;font-weight:600;letter-spacing:-.015em;margin-top:clamp(18px,2vw,30px);text-wrap:pretty}
+.nota{color:var(--humo);margin-top:12px;max-width:34em;text-wrap:pretty}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(18px,1.9vw,28px)}
+.monitor{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+.monitor video{width:100%;height:100%;object-fit:cover;cursor:pointer}
+.gran{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:var(--rojo);color:var(--tinta);display:grid;place-items:center}
+.gran svg{width:34px;height:34px;margin-left:5px}
+.gran[hidden]{display:none}
+
+.editor{margin-top:clamp(12px,1.4vw,20px)}
+.mandos{display:flex;align-items:center;gap:6px 14px;min-height:48px}
+.mandos button{display:inline-flex;align-items:center;gap:9px;min-height:44px;border-radius:22px;font-weight:600;font-size:16px;padding:0 14px;color:#fff;white-space:nowrap}
+.mandos button svg{width:22px;height:22px;flex:none}
+#play{padding:0 11px;margin-left:-11px}
+@media (hover:hover){.mandos button:hover{background:var(--noche)}}
+.reloj{font-variant-numeric:tabular-nums;font-size:16px;color:var(--humo);white-space:nowrap}
+.reloj b{color:#fff;font-weight:600}
+.ahora{flex:1;min-width:0;display:flex;align-items:baseline;gap:4px 14px;font-size:17px;padding-left:14px}
+.ahora span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ahora a{flex:none;color:#fff;font-weight:600;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--rojo);padding:10px 0}
+
+.linea{position:relative;display:grid;grid-template-columns:78px minmax(0,1fr);background:var(--noche);border-radius:10px;padding:0 14px 14px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.rotulos{display:grid;grid-template-rows:30px 26px 66px 42px 28px;gap:4px;font-size:14px;color:var(--humo)}
+.rotulos span{display:flex;align-items:center}
+.marco,.carrete{position:relative;min-width:0}
+.largo{position:relative;display:grid;grid-template-rows:30px 26px 66px 42px 28px;gap:4px;cursor:ew-resize}
+.pista{position:relative;min-width:0}
+.regla{font-size:13px;color:var(--humo);font-variant-numeric:tabular-nums}
+.regla i{position:absolute;bottom:4px;font-style:normal;transform:translateX(-50%);white-space:nowrap}
+.regla i:first-child{transform:none}
+.regla i:last-child{transform:translateX(-100%)}
+.clip{position:absolute;top:0;bottom:0;border-radius:5px;overflow:hidden;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;border-right:2px solid var(--noche)}
+.clip>b{position:absolute;left:0;top:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;font-weight:600;background:rgba(11,11,12,.8);padding:4px 7px 5px;border-radius:0 0 5px 0}
+.pv{--cw:117.34px}
+.pv .clip{background:#232327;opacity:.62}
+.pv s{position:absolute;top:0;bottom:0;overflow:hidden}
+.pv s::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:var(--cw);margin-left:calc(var(--cw)/-2);background:url(./v/tira.webp) calc(var(--k)*var(--cw)*-1) 0/auto 100% no-repeat}
+.pv s.corte{border-right:1px solid rgba(11,11,12,.8)}
+.pv .clip.va{opacity:1;box-shadow:inset 0 0 0 2px #fff}
+.pt .clip{background:#4b4b52;color:#fff;padding:7px 8px;text-overflow:ellipsis}
+.pe .clip{background:#35353b;color:#d9d9de;padding:8px;text-overflow:ellipsis}
+.pm{background:#232327;border-radius:5px;overflow:hidden}
+.pm canvas{position:absolute;inset:0;width:100%;height:100%}
+.aguja{position:absolute;top:4px;bottom:0;width:2px;margin-left:-1px;background:var(--rojo);pointer-events:none;left:calc(var(--t,0)*100%)}
+.aguja::before{content:"";position:absolute;left:50%;top:0;width:15px;height:19px;transform:translateX(-50%);background:var(--rojo);border-radius:3px 3px 8px 8px}
+
+.datos{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:10px 28px;margin-top:clamp(18px,2vw,28px);font-size:17px;line-height:1.3}
+.datos li{color:#fff;font-weight:600}
+.apps a{display:flex;gap:9px;padding:7px 0;margin:-4px 0 -7px;border-radius:4px}
+.apps a:focus-visible{outline-offset:-3px}
+.apps img{width:30px;height:30px;object-fit:contain}
+.datos span{display:block;color:var(--humo);font-weight:400;font-size:15px;margin-bottom:2px}
+
+@media (max-width:999px){
+  .mesa-top{grid-template-columns:minmax(0,1fr);gap:20px}
+  .mesa-top .monitor{order:0}
+  .quien h1 span{display:inline}
+  .quien h1{font-size:clamp(46px,13.2vw,104px)}
+  .datos{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch;row-gap:16px}
+  .datos li:first-child{grid-column:1/-1}
+  .apps{order:9;grid-column:1/-1}
+}
+@media (max-width:760px){
+  .quien h1{letter-spacing:-.055em}
+  .rol{margin-top:14px;font-size:20px}
+  .nota{font-size:16px;margin-top:8px}
+  .monitor{border-radius:0;margin-inline:calc(var(--lado)*-1)}
+  .gran{width:72px;height:72px}
+  .mandos{flex-wrap:wrap;row-gap:0;padding-block:4px}
+  #son{margin-left:auto;margin-right:-10px}
+  .ahora{order:5;flex-basis:100%;padding-left:0;justify-content:space-between}
+  /* como en el editor del celular: la aguja queda quieta y la tira corre debajo */
+  .linea{display:block;margin-inline:calc(var(--lado)*-1);border-radius:0;padding:0 0 12px;touch-action:auto}
+  .rotulos{display:none}
+  .carrete{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+  .carrete::before,.carrete::after{content:"";flex:0 0 50%}
+  .carrete::-webkit-scrollbar{display:none}
+  .largo{grid-template-rows:26px 24px 58px 36px 26px;cursor:grab;flex:none}
+  .pv{--cw:103.12px}
+  .aguja{left:50%;top:2px}
+  .regla i:first-child,.regla i:last-child{transform:translateX(-50%)}
+}
+
+/* trabajos */
+.obra{padding-block:clamp(48px,6.5vw,104px) clamp(40px,5vw,80px)}
+.cab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px clamp(24px,5vw,80px);align-items:end}
+.cab p{max-width:40em;text-wrap:pretty}
+.filtros{position:sticky;top:64px;z-index:20;background:var(--papel);margin-top:clamp(20px,2.6vw,36px);border-bottom:1px solid var(--borde)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding-block:10px}
+.resumen{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:16px}
+.chip{min-height:44px;padding:0 15px;border-radius:22px;font-weight:600;font-size:16px;white-space:nowrap;box-shadow:inset 0 0 0 1.5px #c9c7bf;background:var(--papel);transition:background-color .15s}
+.chip span{color:var(--gris);font-weight:400;margin-left:5px;font-variant-numeric:tabular-nums}
+.chip[aria-pressed=true]{background:var(--tinta);color:#fff;box-shadow:none}
+.chip[aria-pressed=true] span{color:#c9c9ce}
+.chip[disabled]{opacity:.42;cursor:default}
+@media (hover:hover){.chip[aria-pressed=false]:not([disabled]):hover{background:#e4e2da}}
+.rubro{position:relative;display:flex;align-items:center;gap:10px;font-size:16px;white-space:nowrap}
+.rubro select{appearance:none;-webkit-appearance:none;min-height:44px;border:0;border-radius:22px;padding:0 42px 0 17px;background:var(--papel);box-shadow:inset 0 0 0 1.5px #8f8d86;font-weight:600;font-size:16px;cursor:pointer}
+.rubro svg{position:absolute;right:15px;width:14px;height:14px;pointer-events:none}
+.cuenta{color:var(--gris);font-size:16px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;min-height:46px}
+.cuenta button{font-weight:600;color:var(--tinta);text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.grupo{padding-top:clamp(30px,3.6vw,56px)}
+.grupo:first-child{padding-top:14px}
+.grupo>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:18px}
+.grupo h3{font-size:clamp(26px,2.5vw,36px)}
+.grupo header p{color:var(--gris);text-wrap:pretty}
+.rejilla{display:flex;flex-wrap:wrap;gap:26px 14px;align-items:flex-start}
+.pieza{display:block;text-decoration:none;font-size:16px;line-height:1.28;width:46%}
+.foto{position:relative;display:block;overflow:hidden;border-radius:6px;background:#ddd;margin-bottom:9px}
+.foto img,.foto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.foto video{opacity:0;transition:opacity .2s}
+.foto video.si{opacity:1}
+.foto em{position:absolute;right:8px;bottom:8px;display:flex;align-items:center;gap:6px;font-style:normal;font-size:14px;font-weight:600;line-height:1;color:#fff;background:rgba(11,11,12,.82);padding:7px 10px 7px 8px;border-radius:14px;font-variant-numeric:tabular-nums}
+.foto em svg{width:11px;height:11px}
+.pieza strong{display:block;font-weight:650;letter-spacing:-.01em}
+.pieza>span:last-child{color:var(--gris)}
+@media (hover:hover){.pieza:hover .foto img{transform:scale(1.025)}.pieza:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--rojo)}}
+.mas{margin-top:20px}
+.vacio{padding:40px 0 20px;font-size:20px;max-width:28em}
+.vacio button{display:block;margin-top:16px}
+@media (max-width:999px){
+  .cab{grid-template-columns:minmax(0,1fr)}
+  .filtros{top:0}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-inline:var(--lado);scroll-padding-inline:var(--lado)}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+}
+@media (min-width:1000px) and (max-width:1420px){.chip{padding:0 11px;font-size:15px}}
+@media (max-width:760px){.rejilla{gap:20px 10px}.pieza{font-size:15px}.foto em{right:5px;bottom:5px;font-size:13px;padding:6px 8px 6px 7px}}
+
+@media (max-width:400px){.pieza{font-size:14px}.acc .boton{padding:0 18px}}
+
+/* proceso */
+.proceso{background:var(--negro);color:#fff;padding-block:clamp(48px,6.5vw,104px)}
+.proceso .cab p{color:#d3d3d8}
+.pasos{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);margin-top:clamp(24px,3.4vw,48px);align-items:center}
+.pasos ol{list-style:none;display:grid}
+.pasos ol button{display:block;width:100%;text-align:left;padding:13px 0;border-bottom:1px solid var(--raya);color:var(--humo);min-height:52px}
+.pasos ol b{display:block;font-size:22px;font-weight:650;letter-spacing:-.02em;line-height:1.15}
+.pasos ol button span{display:block;font-size:16px;line-height:1.35;margin-top:3px}
+.pasos ol button[aria-current=true]{color:#fff;border-color:var(--rojo)}
+.pasos ol button[aria-current=true] span{color:#d3d3d8}
+@media (hover:hover){.pasos ol button:hover b{color:#fff}}
+@media (max-width:860px){.pasos{grid-template-columns:minmax(0,1fr)}.pasos .monitor{margin-inline:calc(var(--lado)*-1);border-radius:0;position:sticky;top:0;z-index:2}.pasos{align-items:start}}
+
+/* habilidades */
+.sabe{padding-block:clamp(48px,6.5vw,104px)}
+.mapa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(20px,2.6vw,40px);margin-top:clamp(26px,3.4vw,48px)}
+.mapa h3{font-size:25px;letter-spacing:-.025em;line-height:1.08;min-height:2.16em;display:flex;align-items:flex-end;padding-bottom:12px;border-bottom:2px solid var(--tinta)}
+.mapa a{display:grid;grid-template-columns:60px minmax(0,1fr);gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--borde);text-decoration:none;line-height:1.25}
+.mapa img{width:60px;height:60px;object-fit:cover;border-radius:6px;background:#ddd}
+.mapa strong{display:block;font-weight:650;letter-spacing:-.01em}
+.mapa span span{color:var(--gris);font-size:15px}
+@media (hover:hover){.mapa a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--rojo)}}
+@media (max-width:1100px){.mapa{grid-template-columns:repeat(2,minmax(0,1fr))}.mapa h3{min-height:0}}
+@media (max-width:640px){.mapa{grid-template-columns:minmax(0,1fr)}}
+
+/* programas */
+.prog{scroll-margin-top:90px;margin-top:clamp(48px,6vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:20px clamp(20px,4vw,64px)}
+.prog h2{font-size:clamp(30px,3.2vw,46px)}
+.prog ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:18px 22px}
+.prog li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;align-items:center;line-height:1.25}
+.prog i{display:grid;place-items:center;width:58px;height:58px;border-radius:13px;background:var(--tinta)}
+.prog i img{width:38px;height:38px;object-fit:contain}
+.prog li strong{display:block;font-weight:650;font-size:17px;color:var(--tinta)}
+.prog .otros strong{font-weight:650}
+.prog li span{color:var(--gris);font-size:15px}
+.prog .otros{grid-column:2;font-size:17px;max-width:46em;text-wrap:pretty}
+@media (max-width:860px){.prog{grid-template-columns:minmax(0,1fr)}.prog .otros{grid-column:1}}
+@media (max-width:560px){.prog ul{grid-template-columns:minmax(0,1fr);gap:14px}}
+
+/* perfil */
+.perfil{background:var(--blanco);padding-block:clamp(48px,6.5vw,104px)}
+.perfil .dentro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:30px clamp(28px,6vw,100px)}
+.perfil .texto p{font-size:clamp(18px,1.45vw,21px);line-height:1.48;margin-top:20px;max-width:33em;text-wrap:pretty}
+.perfil .texto p:first-of-type{margin-top:26px}
+.perfil .texto .invita{font-weight:650;letter-spacing:-.01em}
+.ficha h3{font-size:22px;letter-spacing:-.02em;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+.ficha h3:not(:first-child){margin-top:36px}
+.ficha dl>div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 18px;padding:14px 0;border-bottom:1px solid #e3e2dd}
+.ficha dt{color:var(--gris);font-variant-numeric:tabular-nums}
+.ficha dd strong{display:block;font-weight:650;line-height:1.3}
+.ficha dd span{color:var(--gris);display:block;margin-top:3px;font-size:16px;line-height:1.42}
+@media (max-width:860px){.perfil .dentro{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.ficha dl>div{grid-template-columns:minmax(0,1fr)}}
+
+/* contacto */
+.contacto{background:var(--rojo);color:var(--tinta);padding-block:clamp(56px,7.5vw,120px) clamp(40px,5vw,72px)}
+.contacto h2{font-size:clamp(46px,9.4vw,148px);line-height:.88;font-weight:800;letter-spacing:-.05em}
+.contacto .lead{font-size:clamp(19px,1.7vw,25px);line-height:1.35;font-weight:500;max-width:29em;margin-top:clamp(18px,2.2vw,32px);text-wrap:pretty}
+.vias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px clamp(20px,4vw,60px);margin-top:clamp(28px,3.6vw,54px)}
+.via{border-top:2px solid var(--tinta);padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+.via p{flex:1 0 100%;font-size:clamp(21px,2.3vw,34px);font-weight:700;letter-spacing:-.025em;line-height:1.1;overflow-wrap:anywhere}
+@media (max-width:760px){.vias{grid-template-columns:minmax(0,1fr);gap:30px}}
+.pie{background:var(--negro);color:var(--humo);padding-block:30px 36px;font-size:15px}
+.pie .dentro{display:grid;gap:8px}
+.pie strong{color:#fff;font-size:17px}
+.pie p{max-width:62em;text-wrap:pretty}
+
+/* visor */
+#visor{border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--negro);color:#fff;overflow:hidden}
+#visor[open]{display:grid;grid-template-columns:minmax(0,1fr) 392px}
+#visor::backdrop{background:var(--negro)}
+.v-media{position:relative;min-width:0;min-height:0;display:grid;place-items:center;padding:28px;background:#1b1b1e;overflow:hidden;touch-action:pan-y pinch-zoom;overscroll-behavior:contain}
+.v-media img,.v-media video{max-width:100%;max-height:100%;min-height:0;width:auto;height:auto;object-fit:contain;border-radius:4px}
+.v-media video{width:100%;height:100%;background:transparent}
+.v-media img{cursor:zoom-in}
+.v-media.grande{display:block;overflow:auto;padding:0;touch-action:auto}
+.v-media.grande img{max-width:none;max-height:none;cursor:zoom-out;border-radius:0;margin:auto}
+.v-info{display:flex;flex-direction:column;min-height:0;padding:26px 30px 22px;overflow:auto;background:var(--negro)}
+.v-tipo{display:inline-flex;align-self:flex-start;font-size:15px;font-weight:600;padding:6px 12px 7px;border-radius:16px;line-height:1.1;background:var(--raya)}
+.v-tipo.real{background:var(--rojo);color:var(--tinta)}
+.v-info h2{font-size:32px;line-height:1.04;margin-top:18px;letter-spacing:-.03em}
+.v-marca{font-size:18px;color:#d3d3d8;margin-top:7px}
+.v-idea{margin-top:18px;font-size:18px;line-height:1.5;text-wrap:pretty}
+.v-hice{margin-top:14px;display:grid;gap:7px;color:#d3d3d8;font-size:16px;line-height:1.4}
+.v-hice li{padding-left:18px;position:relative}
+.v-hice li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--rojo)}
+.v-info dl{margin-top:22px;font-size:16px;border-top:1px solid var(--raya)}
+.v-info dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--raya)}
+.v-info dt{color:var(--humo)}
+.v-info dd{text-align:right}
+.v-pie{margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:10px}
+.v-pie button{min-height:48px;padding:0 18px;border-radius:24px;background:var(--raya);font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:8px}
+.v-pie span{margin-inline:auto;color:var(--humo);font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.v-x{position:sticky;top:-10px;align-self:flex-end;flex:none;width:48px;height:48px;margin:-10px -14px -38px 0;border-radius:50%;background:var(--raya);display:grid;place-items:center;z-index:3}
+.v-x svg,.v-pie svg{width:18px;height:18px}
+@media (hover:hover){.v-pie button:hover,.v-x:hover{background:#45454c}}
+@media (max-width:999px){
+  #visor[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+  .v-media{padding:10px}
+  .v-media img,.v-media video{border-radius:2px}
+  .v-info{padding:16px 18px 12px;max-height:46dvh}
+  .v-x{top:0;margin:-4px -6px -44px 0}
+  .v-info h2{font-size:24px;margin-top:14px}
+  .v-marca{font-size:16px;margin-top:3px}
+  .v-idea{font-size:16px;margin-top:8px;line-height:1.42}
+  .v-hice{font-size:15px;margin-top:10px}
+  .v-info dl{margin-top:12px;font-size:15px}
+  .v-info dl div{padding:7px 0}
+  .v-pie{position:sticky;bottom:-12px;margin-bottom:-12px;padding:10px 0 12px;background:var(--negro)}
+}
+@media (max-width:999px) and (orientation:landscape){#visor[open]{grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:none}.v-info{max-height:none}}
+::view-transition-group(pieza){animation-duration:.32s;animation-timing-function:cubic-bezier(.2,.75,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{transition:none!important;animation:none!important}}
+#v-t:focus,#v-t:focus-visible{outline:none}
+</style>
+</head>
+<body>
+<header class="tope">
+  <div class="dentro">
+    <a class="marca" href="#inicio">Ever Jiménez</a>
+    <nav aria-label="Secciones">
+      <a class="fijo" href="#trabajos">Trabajos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#habilidades">Habilidades</a>
+      <a class="fijo" href="#perfil">Perfil</a>
+    </nav>
+    <a class="boton rojo" href="#contacto">Contacto</a>
+  </div>
+</header>
+
+<main>
+<section class="mesa" id="inicio" aria-label="Presentación">
+  <div class="dentro">
+    <div class="mesa-top">
+      <div class="quien">
+        <h1><span>Ever</span> <span>Jiménez</span></h1>
+        <p class="rol">Edito videos, diseño anuncios y animo en 2D y 3D para equipos de mercadeo.</p>
+        <p class="nota">Esta página acompaña mi currículum. Aquí están mis trabajos para clientes y muestras de todo lo que puedo producir, ordenadas por tipo.</p>
+        <p class="acc"><a class="boton rojo" href="#trabajos">Ver los trabajos</a><a class="boton borde" href="#contacto">Contactarme</a></p>
+      </div>
+      <div class="monitor">
+        <video id="reel" poster="./v/reel.webp" muted playsinline loop preload="auto" aria-label="Reel con los trabajos de esta página"></video>
+        <button class="gran" id="gran" type="button" aria-label="Reproducir el reel" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.6v18.8a1 1 0 0 0 1.5.9l15.6-9.4a1 1 0 0 0 0-1.8L6.500 1.700A1 1 0 0 0 5 2.600Z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+
+    <div class="editor">
+      <div class="mandos">
+        <button type="button" id="play" aria-label="Pausar"></button>
+        <span class="reloj"><b id="tc">0:00</b> / <span id="tt">0:30</span></span>
+        <p class="ahora"><span id="ahora"></span><a id="abrir" href="#trabajos">Ver esta pieza</a></p>
+        <button type="button" id="son"></button>
+      </div>
+      <div class="linea" id="linea">
+        <div class="rotulos" aria-hidden="true"><span></span><span>Títulos</span><span>Video</span><span>Música</span><span>Efectos</span></div>
+        <div class="marco">
+          <div class="carrete" id="carrete" role="slider" tabindex="0" aria-label="Línea de tiempo del reel. Use las flechas para moverse" aria-valuemin="0">
+            <div class="largo" id="largo"></div>
+          </div>
+          <div class="aguja" id="aguja"></div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="datos">
+      <li><span>Disponible</span>Tiempo completo, teletrabajo o por proyecto</li>
+      <li><span>Edito video desde</span>2021</li>
+      <li class="apps"><span>Programas</span><a href="#programas" id="apps" aria-label="Ver los programas que uso"></a></li>
+      <li><span>Ubicación</span>Costa Rica</li>
+    </ul>
+  </div>
+</section>
+
+<section class="obra" id="trabajos" aria-labelledby="t-trabajos">
+  <div class="dentro cab">
+    <h2 id="t-trabajos">Trabajos</h2>
+    <p>Los cinco primeros videos los hice para empresas de Costa Rica. Lo demás son muestras de marcas inventadas, hechas con ayuda de inteligencia artificial, para enseñar los formatos y estilos que puedo producir.</p>
+  </div>
+  <div class="filtros" id="filtros">
+    <div class="dentro chips" id="chips" role="group" aria-label="Filtrar por tipo de trabajo"></div>
+  </div>
+  <div class="dentro">
+    <div class="resumen">
+      <p class="cuenta" id="cuenta" role="status"></p>
+      <div class="rubro"><label for="rubro">Rubro</label><select id="rubro"></select><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4.500 7 9.500l5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </div>
+    <div id="galeria"></div>
+  </div>
+</section>
+
+<section class="proceso" id="proceso" aria-labelledby="t-proceso">
+  <div class="dentro">
+    <div class="cab">
+      <h2 id="t-proceso">Así se arma un comercial</h2>
+      <p>El mismo plano, desde las líneas del modelo hasta el sonido final. Toque una etapa para verla.</p>
+    </div>
+    <div class="pasos">
+      <div class="monitor">
+        <video id="montaje" src="./v/montaje.mp4" poster="./v/montaje.webp" playsinline preload="metadata" aria-label="Las seis etapas de un comercial de café en 3D"></video>
+        <button class="gran" id="gran-m" type="button" aria-label="Reproducir las seis etapas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.600v18.800a1 1 0 0 0 1.500.900l15.600-9.400a1 1 0 0 0 0-1.800L6.500 1.700A1 1 0 0 0 5 2.600Z" fill="currentColor"/></svg></button>
+      </div>
+      <ol id="pasos"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="sabe" id="habilidades" aria-labelledby="t-habilidades">
+  <div class="dentro">
+    <div class="cab">
+      <h2 id="t-habilidades">Lo que sé hacer</h2>
+      <p>Toque cualquier línea para ver un ejemplo.</p>
+    </div>
+    <div class="mapa" id="mapa"></div>
+    <div class="prog" id="programas">
+      <h2>Programas que uso</h2>
+      <ul id="programas-l"></ul>
+      <p class="otros">También trabajo con <strong>Canva</strong>, <strong>Meta Business Suite</strong> para manejar redes sociales, <strong>Excel</strong> y <strong>Word</strong>, y con inteligencia artificial generativa: <strong>Claude</strong> y <strong>Higgsfield</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="perfil" id="perfil" aria-labelledby="t-perfil">
+  <div class="dentro">
+    <div class="texto">
+      <h2 id="t-perfil">Perfil</h2>
+      <p>Me dedico a editar videos desde 2021. Empecé con encargos a distancia, hablando directo con cada cliente, haciendo sus correcciones y entregando en plazos cortos.</p>
+      <p>Tengo experiencia en videos para redes, de producto y para empresas. Lo que más cuido es que la idea se entienda: dejo lo que ayuda a contarla y quito lo que estorba.</p>
+      <p>Me gusta encargarme de todo el video: el ritmo, el color, el sonido, las letras y, cuando hace falta, la animación o el 3D. También me adapto al estilo de cada marca, con sus colores, sus letras y su forma de hablar.</p>
+      <p class="invita">Si tiene una idea, o quiere que me adapte a algún trabajo, con gusto.</p>
+    </div>
+    <div class="ficha">
+      <h3>Cómo edito</h3>
+      <dl>
+        <div><dt>Material</dt><dd><strong>Veo todo antes de cortar</strong><span>Aparto las mejores partes y armo el video con ellas.</span></dd></div>
+        <div><dt>Arranque</dt><dd><strong>Lo más fuerte va primero</strong><span>En los primeros segundos la persona decide si se queda.</span></dd></div>
+        <div><dt>Ritmo</dt><dd><strong>Corto siguiendo la música o la voz</strong><span>Si una parte se siente larga, la recorto.</span></dd></div>
+        <div><dt>Sonido</dt><dd><strong>Le busco un sonido a cada movimiento</strong><span>Y reviso que el mensaje se entienda también sin volumen.</span></dd></div>
+      </dl>
+      <h3>Cómo trabajo</h3>
+      <dl>
+        <div><dt>Al inicio</dt><dd><strong>Pregunto bastante</strong><span>Qué quiere lograr, quién lo va a ver y dónde se va a publicar. Con una nota de voz alcanza.</span></dd></div>
+        <div><dt>Avances</dt><dd><strong>Le muestro pronto un primer corte</strong><span>Todavía sin pulir, cuando es fácil cambiar de rumbo.</span></dd></div>
+        <div><dt>Cambios</dt><dd><strong>Hago las correcciones con usted</strong><span>Si algo no funciona, le digo por qué y le propongo otra salida.</span></dd></div>
+        <div><dt>Entrega</dt><dd><strong>Entrego cuando dije</strong><span>En la medida que pide cada red y con tiempo para el último cambio, que siempre aparece.</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto" aria-labelledby="t-contacto">
+  <div class="dentro">
+    <h2 id="t-contacto">¿Buscan editor?</h2>
+    <p class="lead">Escríbame por un puesto o para coordinar una entrevista. Estoy disponible a tiempo completo, en teletrabajo o por proyecto.</p>
+    <div class="vias">
+      <div class="via"><p>+506 6089 9771</p><a class="boton negro" target="_blank" rel="noopener" href="https://wa.me/50660899771?text=Hola%2C%20Ever.%20Vi%20su%20portafolio%20y%20quisiera%20conversar%20sobre%20un%20puesto.">Escribir por WhatsApp</a><button class="boton borde" type="button" data-copia="+506 6089 9771">Copiar número</button></div>
+      <div class="via"><p>eversoto0602@gmail.com</p><a class="boton negro" href="mailto:eversoto0602@gmail.com?subject=Puesto%20de%20editor">Enviar correo</a><button class="boton borde" type="button" data-copia="eversoto0602@gmail.com">Copiar correo</button></div>
+    </div>
+    <p class="solo-lector" id="copiado" role="status"></p>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="dentro">
+    <strong>Ever Jiménez</strong>
+    <p>Las marcas de las muestras son inventadas; sus precios, direcciones y teléfonos no son reales. Los logotipos de los programas pertenecen a sus empresas.</p>
+  </div>
+</footer>
+
+<dialog id="visor" aria-labelledby="v-t">
+  <div class="v-media" id="v-media"></div>
+  <div class="v-info">
+    <button class="v-x" id="v-x" type="button" aria-label="Cerrar"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 3 12 12M15 3 3 15" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></svg></button>
+    <p class="v-tipo" id="v-tipo"></p>
+    <h2 id="v-t" tabindex="-1"></h2>
+    <p class="v-marca" id="v-marca"></p>
+    <p class="v-idea" id="v-idea"></p>
+    <ul class="v-hice" id="v-hice"></ul>
+    <dl id="v-datos"></dl>
+    <div class="v-pie"><button type="button" id="v-ant"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11.500 3 5.500 9l6 6" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>Anterior</button><span id="v-n"></span><button type="button" id="v-sig">Siguiente<svg viewBox="0 0 18 18" aria-hidden="true"><path d="m6.500 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+</dialog>
+
+<script>
+{
+/* ---------- contenido de la página ---------- */
+const VIDEOS = [
+  {"id": "fis-agua", "tipo": "clientes", "origen": "cliente", "rubro": "tecnologia", "tags": ["clientes", "video", "animacion"], "que": "Sensor de fugas de agua", "marca": "FIS Costa Rica", "titular": "", "idea": "Video vertical que presenta un sensor de fugas: el producto en movimiento, textos breves y un cierre con sus funciones.", "formato": "Vertical 9:16", "w": 720, "h": 1280, "dur": 22.8, "color": "#3c545c", "mp4": "./media/fis-agua.mp4", "previa": "./media/fis-agua-preview.mp4", "chica": "./media/fis-agua-sm.webp", "grande": "./media/fis-agua.webp", "hice": ["Animación de anillos y ondas alrededor del producto", "Recorte y revelado del sensor", "Tarjeta de alertas locales y remotas", "Cierre con la identidad de la empresa"]},
+  {"id": "licitaciones", "tipo": "clientes", "origen": "cliente", "rubro": "oficina", "tags": ["clientes", "video"], "que": "Participación en licitaciones", "marca": "Consultorías Administrativas", "titular": "", "idea": "Video para redes dirigido a empresas que quieren venderle al Estado. Cada titular plantea una duda y la resuelve.", "formato": "Vertical 9:16", "w": 720, "h": 1280, "dur": 51.7, "color": "#676b79", "mp4": "./media/licitaciones.mp4", "previa": "./media/licitaciones-preview.mp4", "chica": "./media/licitaciones-sm.webp", "grande": "./media/licitaciones.webp", "hice": ["Estructura del mensaje: una duda y su respuesta por bloque", "Tarjetas animadas de requisitos", "Reencuadre de horizontal a vertical y corrección de color", "Textos pensados para leerse sin sonido"]},
+  {"id": "fis-gases", "tipo": "clientes", "origen": "cliente", "rubro": "tecnologia", "tags": ["clientes", "video", "animacion"], "que": "Monitoreo de gases", "marca": "FIS Costa Rica", "titular": "", "idea": "Segunda pieza de la serie: un sensor de amoníaco y sulfuro de hidrógeno, con la misma línea gráfica.", "formato": "Vertical 9:16", "w": 720, "h": 1280, "dur": 19.6, "color": "#3f565c", "mp4": "./media/fis-gases.mp4", "previa": "./media/fis-gases-preview.mp4", "chica": "./media/fis-gases-sm.webp", "grande": "./media/fis-gases.webp", "hice": ["Animación de las fórmulas NH₃ y H₂S", "Recorte del producto y montaje sobre fondo propio", "Tarjeta de especificaciones", "Tipografía y paleta de la marca"]},
+  {"id": "consultorias", "tipo": "clientes", "origen": "cliente", "rubro": "oficina", "tags": ["clientes", "video"], "que": "Capacitación en compras públicas", "marca": "Consultorías Administrativas", "titular": "", "idea": "Video vertical para promocionar un curso, con ritmo pausado para que cada texto se alcance a leer.", "formato": "Vertical 9:16", "w": 720, "h": 1280, "dur": 40.5, "color": "#44515c", "mp4": "./media/consultorias.mp4", "previa": "./media/consultorias-preview.mp4", "chica": "./media/consultorias-sm.webp", "grande": "./media/consultorias.webp", "hice": ["Tarjetas de texto sobre imagen", "Ritmo y transiciones entre temas", "Cierre con los datos de contacto"]},
+  {"id": "recursos", "tipo": "clientes", "origen": "cliente", "rubro": "oficina", "tags": ["clientes", "video"], "que": "Recursos y apelaciones", "marca": "Consultorías Administrativas", "titular": "", "idea": "Video informativo para quien no quedó conforme con el resultado de una licitación.", "formato": "Vertical 9:16", "w": 720, "h": 1280, "dur": 37.7, "color": "#2a343f", "mp4": "./media/recursos.mp4", "previa": "./media/recursos-preview.mp4", "chica": "./media/recursos-sm.webp", "grande": "./media/recursos.webp", "hice": ["Un paso del procedimiento por escena", "Rótulo y titular en cada escena", "Reencuadre a vertical y corrección de color"]},
+  {"id": "neblina", "tipo": "muestras", "origen": "muestra", "rubro": "comida", "tags": ["video", "animacion"], "que": "Comercial en 3D", "marca": "Café Neblina", "titular": "Se cosecha entre nubes.", "idea": "La lata y los granos no existen. Todo está hecho en 3D, con la luz y el enfoque de una foto de producto.", "formato": "Horizontal 16:9", "w": 1280, "h": 720, "dur": 10.5, "color": "#99a69c", "mp4": "./v/neblina.mp4", "previa": "./v/neblina-p.mp4", "chica": "./v/neblina-s.webp", "grande": "./v/neblina.webp", "hice": ["Modelado de la lata, la etiqueta y los granos", "Caída de los granos con física y cámara lenta", "Corrección de color, neblina y texto", "Granos, ambiente y música creados para la pieza"]},
+  {"id": "brasa", "tipo": "muestras", "origen": "muestra", "rubro": "comida", "tags": ["video", "animacion"], "que": "Anuncio animado con una foto", "marca": "Brasa Brava", "titular": "Se pide con servilletas extra.", "idea": "Una sola foto separada en capas. La hamburguesa se arma ingrediente por ingrediente y luego se abre para nombrarlos.", "formato": "Vertical 4:5", "w": 1080, "h": 1350, "dur": 9.0, "color": "#523b26", "mp4": "./v/brasa.mp4", "previa": "./v/brasa-p.mp4", "chica": "./v/brasa-s.webp", "grande": "./v/brasa.webp", "hice": ["Recorte de cada ingrediente y relleno de lo que queda detrás", "Armado al ritmo de la música", "Rótulos que siguen a cada capa"]},
+  {"id": "pulso", "tipo": "muestras", "origen": "muestra", "rubro": "deporte", "tags": ["video"], "que": "Reel de gimnasio", "marca": "Pulso", "titular": "El lunes no existe.", "idea": "Letras, foto y cortes caen sobre el golpe de la música. El mensaje se entiende aunque el teléfono esté sin sonido.", "formato": "Vertical 9:16", "w": 1080, "h": 1920, "dur": 13.1, "color": "#3b2620", "mp4": "./v/pulso.mp4", "previa": "./v/pulso-p.mp4", "chica": "./v/pulso-s.webp", "grande": "./v/pulso.webp", "hice": ["Cortes y letras al ritmo", "Foto tratada con un solo color", "Formato vertical para reels e historias"]},
+  {"id": "bujia", "tipo": "muestras", "origen": "muestra", "rubro": "carros", "tags": ["video"], "que": "Reel hablado con subtítulos", "marca": "Taller Bujía", "titular": "Ese ruidito", "idea": "Un consejo de taller en 28 segundos: qué avisa cada ruido y cuánto cuesta esperar.", "formato": "Vertical 9:16", "w": 1080, "h": 1920, "dur": 28.0, "color": "#7b7555", "mp4": "./v/bujia.mp4", "previa": "./v/bujia-p.mp4", "chica": "./v/bujia-s.webp", "grande": "./v/bujia.webp", "hice": ["Subtítulos palabra por palabra", "Guion, voz generada y efectos de sonido", "Un dibujo animado para cada ruido"]},
+  {"id": "techos", "tipo": "muestras", "origen": "muestra", "rubro": "casa", "tags": ["video", "animacion"], "que": "Comercial contado con sonido", "marca": "Techos Firme", "titular": "Que llueva.", "idea": "Afuera cae un aguacero y adentro duerme un gato. El sonido cambia a cada lado del techo y cuenta la historia.", "formato": "Horizontal 16:9", "w": 1280, "h": 720, "dur": 14.0, "color": "#8a7b63", "mp4": "./v/techos.mp4", "previa": "./v/techos-p.mp4", "chica": "./v/techos-s.webp", "grande": "./v/techos.webp", "hice": ["Lluvia, truenos y ronroneo creados desde cero", "Ilustración y animación 2D", "Contraste entre tormenta y silencio"]},
+  {"id": "perezoso", "tipo": "muestras", "origen": "muestra", "rubro": "turismo", "tags": ["video", "animacion"], "que": "Ilustración animada", "marca": "Ruta Perezosa", "titular": "Costa Rica, sin prisa.", "idea": "Un día completo en trece segundos. Pasan el sol, la lluvia y la noche, y el perezoso avanza 38 centímetros.", "formato": "Horizontal 16:9", "w": 1920, "h": 1080, "dur": 13.0, "color": "#78938f", "mp4": "./v/perezoso.mp4", "previa": "./v/perezoso-p.mp4", "chica": "./v/perezoso-s.webp", "grande": "./v/perezoso.webp", "hice": ["Personaje animado por partes", "Cielo, luces y sombras que cambian con la hora", "El mismo dibujo del afiche, ahora en video"]},
+  {"id": "arista", "tipo": "muestras", "origen": "muestra", "rubro": "oficina", "tags": ["video"], "que": "Video explicativo", "marca": "arista", "titular": "Una compra, seis pasos", "idea": "El proceso de compras de una oficina en 42 segundos, con un color y un dibujo por paso.", "formato": "Horizontal 16:9", "w": 1920, "h": 1080, "dur": 42.2, "color": "#e98865", "mp4": "./v/arista.mp4", "previa": "./v/arista-p.mp4", "chica": "./v/arista-s.webp", "grande": "./v/arista.webp", "hice": ["Guion y voz generada", "Una infografía convertida en video", "Barra de avance para ubicarse"]},
+  {"id": "logos", "tipo": "muestras", "origen": "muestra", "rubro": "", "tags": ["video", "animacion"], "que": "Logotipos animados", "marca": "Ocho marcas", "titular": "Cada logo se mueve como lo que vende", "idea": "El de internet pasa corriendo, el de helados se derrite, el de lentes se enfoca y el de la veterinaria mueve la cola.", "formato": "Horizontal 16:9", "w": 1920, "h": 1080, "dur": 15.0, "color": "#fc75a0", "mp4": "./v/logos.mp4", "previa": "./v/logos-p.mp4", "chica": "./v/logos-s.webp", "grande": "./v/logos.webp", "hice": ["Animación de letras y símbolos", "Un sonido propio para cada marca"]},
+  {"id": "formatos", "tipo": "muestras", "origen": "muestra", "rubro": "finanzas", "tags": ["video"], "que": "Una campaña en seis medidas", "marca": "semilla", "titular": "Una idea, seis medidas", "idea": "El mismo anuncio pasa de historia a publicación, video, valla y banner sin perder el orden ni la lectura.", "formato": "Horizontal 16:9", "w": 1920, "h": 1080, "dur": 13.4, "color": "#806591", "mp4": "./v/formatos.mp4", "previa": "./v/formatos-p.mp4", "chica": "./v/formatos-s.webp", "grande": "./v/formatos.webp", "hice": ["Composición que se reacomoda en cada medida", "Textos que se acortan cuando el espacio baja"]},
+  {"id": "montaje", "tipo": "muestras", "origen": "muestra", "rubro": "comida", "tags": ["video", "animacion"], "que": "Detrás del comercial en 3D", "marca": "Café Neblina", "titular": "Así se arma un comercial", "idea": "Las seis etapas del mismo plano, desde las líneas del modelo hasta el sonido final.", "formato": "Horizontal 16:9", "w": 1280, "h": 720, "dur": 15.0, "color": "#929993", "mp4": "./v/montaje.mp4", "previa": "./v/montaje-p.mp4", "chica": "./v/montaje-s.webp", "grande": "./v/montaje.webp", "hice": ["Modelo, luz y materiales", "Color antes y después", "Texto y sonido"]}
+];
+// número, tipo, rubro, qué es, marca, titular, idea, formato, ancho, alto, color de espera
+const ANUNCIOS = [
+  ["10", "redes", "comida", "Anuncio de hamburguesa", "Brasa Brava", "Se pide con servilletas extra.", "La foto se ve de cerca y el titular avisa lo que viene. El precio queda abajo, donde se busca.", "Publicación 4:5", 2160, 2700, "#5f4730"],
+  ["23", "redes", "causas", "Donación de sangre", "Campaña de donación", "Usted es mi tipo.", "Dos tipos de sangre forman un corazón, y el titular suena a piropo.", "Publicación 4:5", 2160, 2700, "#f3a1a5"],
+  ["45", "redes", "carros", "Anuncio de taller mecánico", "Taller Bujía", "Ese ruidito no se quita subiendo el radio.", "Una mano en la perilla y una verdad que todo chofer conoce. Tiene su versión en video.", "Publicación 4:5", 2160, 2700, "#292520"],
+  ["31", "redes", "moda", "Lanzamiento de tenis", "tramo", "Kilómetro cero.", "El cero del titular es una pista de atletismo y el tenis la atraviesa.", "Publicación 4:5", 2160, 2700, "#b886a1"],
+  ["21", "redes", "salud", "Clínica veterinaria", "colitas", "Él no habla. Nosotros le entendemos.", "El perro cuenta su síntoma en un globo de texto y la clínica lo traduce.", "Publicación 4:5", 2160, 2700, "#7b9996"],
+  ["15", "redes", "comida", "Historia de heladería", "Copo", "Derretirse es parte del plan.", "El fondo se derrite igual que el helado. Está pensada para entenderse en tres segundos.", "Historia vertical", 2160, 3840, "#d1acb8"],
+  ["35", "redes", "deporte", "Historia de gimnasio", "Pulso", "El lunes no existe. Empiece hoy.", "La barra sostiene el titular. Le habla a quien siempre va a empezar el lunes.", "Historia vertical", 2160, 3840, "#432d27"],
+  ["38", "redes", "casa", "Anuncio de taladro", "Don Perno", "El concreto, como queque.", "Una tajada de queque hecha de concreto explica para qué sirve el taladro.", "Publicación 4:5", 2160, 2700, "#b8805c"],
+  ["47", "redes", "tecnologia", "Reparación de celulares", "Cel Clínica", "Antes de darle vuelta, guarde este número.", "El celular bocabajo en la calle, justo en el segundo antes de ver el daño.", "Publicación 4:5", 2160, 2700, "#605f59"],
+  ["24", "redes", "finanzas", "Cuenta de ahorro", "semilla", "Empiece con lo del café.", "De una taza nace una moneda. Abajo está la cuenta: ₡1.500 al día suman ₡547.500 al año.", "Publicación 4:5", 2160, 2700, "#c2a2d4"],
+  ["22", "redes", "salud", "Clínica dental", "nácar", "Salga bien en la cédula.", "El miedo de todos, salir mal en la cédula, convertido en una razón para pedir cita.", "Publicación 4:5", 2160, 2700, "#add2ce"],
+  ["53", "redes", "turismo", "Historia de hotel", "Hotel Marea Baja", "Estoy fuera de la oficina.", "El correo automático de vacaciones, visto desde la hamaca.", "Historia vertical", 2160, 3840, "#8b8e87"],
+  ["41", "redes", "casa", "Historia de techos", "Techos Firme", "Que llueva.", "Dos palabras alcanzan cuando el producto es un buen techo. Tiene su versión en video.", "Historia vertical", 2160, 3840, "#5f6e7c"],
+  ["36", "redes", "deporte", "Clases de yoga", "Raíz", "Respire. Eso ya cuenta.", "La figura echa raíces debajo de la tierra: es el nombre de la marca, dibujado.", "Publicación 4:5", 2160, 2700, "#958b74"],
+  ["46", "redes", "carros", "Anuncio de lavacar", "espuma", "Nosotros sí le hacemos caso.", "Alguien escribió «Lávame» en el vidrio sucio y la marca le contesta.", "Publicación 4:5", 2160, 2700, "#80aac5"],
+  ["27", "redes", "tiendas", "Tienda de juguetes", "La Trompería", "Pilas no incluidas. Ni necesarias.", "Un trompo de madera que parece girar en una foto quieta.", "Publicación 4:5", 2160, 2700, "#d9a427"],
+  ["43", "redes", "casa", "Limpieza de casas", "Brillo", "El domingo es suyo.", "En vez de una escoba, muestra lo que la gente compra: un domingo con los pies arriba.", "Publicación 4:5", 2160, 2700, "#9c958c"],
+  ["32", "redes", "moda", "Sérum hidratante", "Rocío", "Agua, y casi nada más.", "Un producto de cinco ingredientes con un anuncio igual de limpio.", "Publicación 4:5", 2160, 2700, "#becabe"],
+  ["59", "redes", "causas", "Academia de inglés", "Academia Puente", "Deje de decir “yes, yes”.", "Un chat que retrata a quien contesta «yes, yes» a todo.", "Publicación 4:5", 2160, 2700, "#98c7e9"],
+  ["11", "redes", "comida", "Anuncio de pizza", "Media Luna", "La mitad suya. La otra también.", "Dos mitades y dos frases: el titular se parte igual que la pizza.", "Publicación 4:5", 2160, 2700, "#c4634d"],
+  ["44", "redes", "casa", "Casa en venta", "nido", "La cocina donde van a terminar todas las fiestas.", "La casa se vende por el lugar donde todo el mundo termina conversando.", "Publicación 4:5", 2160, 2700, "#a39380"],
+  ["29", "redes", "tiendas", "Vivero", "Hoja Nueva", "Plantas para gente que mata plantas.", "Le habla a quien ya lo intentó y perdió, y le ofrece la planta más difícil de matar.", "Publicación 4:5", 2160, 2700, "#c4aba7"],
+  ["51", "redes", "oficina", "Alquiler de oficinas", "sede", "Su oficina, sin tanto contrato.", "Un contrato de tres cláusulas: traiga su compu, salude al entrar, el café ya está hecho.", "Publicación 4:5", 2160, 2700, "#7c8dea"],
+  ["16", "redes", "comida", "Panadería", "miga", "Abrimos a las 5. El olor, desde las 3.", "El titular vende el olor, que es lo que una foto no puede mostrar.", "Publicación 4:5", 2160, 2700, "#675445"],
+  ["04", "redes", "oficina", "Servicio de contabilidad", "Cuadra", "Cuentas que cuadran.", "Una factura que cobra cero colones por los sustos y pone «paz mental» en el total.", "Publicación 4:5", 2160, 2700, "#dea9ba"],
+  ["01", "redes", "oficina", "Anuncio de vacante", "arista", "Buscamos a quien sabe dónde está todo.", "Un archivador completo para describir el puesto. La gaveta abierta espera el currículum.", "Publicación 4:5", 2160, 2700, "#527662"],
+  ["03", "redes", "oficina", "Curso de Excel", "Academia Celda", "¿Usa Excel… o suma con calculadora y lo apunta en Excel?", "El anuncio es una hoja de cálculo: la fórmula, las celdas y cada dato del curso en su casilla.", "Publicación 1:1", 2160, 2160, "#dae0d5"],
+  ["17", "afiches", "comida", "Afiche de café", "Neblina", "Se cosecha entre nubes.", "El nombre de la marca se pierde en la neblina del cafetal.", "Afiche vertical", 2400, 3200, "#868a79"],
+  ["20", "afiches", "salud", "Afiche de óptica", "Lupa", "Si no lee la última línea de este afiche, ya es hora.", "Un cartel de letras que hace el examen de la vista mientras se lee.", "Afiche vertical", 2400, 3200, "#e0d8d7"],
+  ["56", "afiches", "eventos", "Obra de teatro", "Grupo Tramoya", "La silla del abuelo", "La silla está vacía, pero en la pared hay una sombra sentada.", "Afiche vertical", 2400, 3400, "#924a2c"],
+  ["40", "afiches", "casa", "Afiche de pinturas", "tono", "Cambie de casa sin mudarse.", "Una pared, dos colores y una pareja que todavía no se pone de acuerdo.", "Afiche vertical", 2400, 3200, "#9e9577"],
+  ["55", "afiches", "eventos", "Festival de música", "Festival Cigarra", "Todo el ruido del verano", "Una cigarra de frente, con ondas de sonido, encabeza un cartel de seis bandas.", "Afiche vertical", 2400, 3400, "#c89623"],
+  ["05", "afiches", "oficina", "Congreso de administración", "Congreso de administración", "Menos papeles", "El afiche se está triturando a sí mismo, y la fecha y el lugar todavía se leen entre las tiras.", "Afiche vertical", 2400, 3200, "#88968f"],
+  ["58", "afiches", "eventos", "Feria del agricultor", "Barrio Los Jocotes", "Madrugue, que el aguacate no espera.", "Un aguacate convertido en despertador, para una feria que abre a las cinco.", "Afiche vertical", 2400, 3200, "#e2afaa"],
+  ["33", "afiches", "moda", "Afiche de barbería", "Navaja Fina", "Entra Juan. Sale Don Juan.", "El antes y el después en un solo retrato, partido por la mitad.", "Afiche vertical", 2400, 3200, "#955b57"],
+  ["52", "afiches", "turismo", "Afiche de turismo", "Ruta Perezosa", "Costa Rica, sin prisa.", "El perezoso vende el viaje: caminatas lentas por el Caribe Sur. Tiene su versión animada.", "Afiche vertical", 2400, 3400, "#9a8e6f"],
+  ["37", "afiches", "deporte", "Carrera nocturna", "Carrera Luna Llena", "Corra de noche. Duerma como nunca.", "La luna es el cero de los 10K y cada corredor lleva su foco.", "Afiche vertical", 2400, 3200, "#725677"],
+  ["61", "afiches", "causas", "Adopción de perros", "Campaña de adopción", "Se busca humano", "El cartel de perro perdido, al revés: aquí es el perro quien busca. Abajo, tiras con el teléfono para arrancar.", "Afiche vertical", 2400, 3200, "#9eb3c7"],
+  ["30", "afiches", "moda", "Moda de lino", "Telar", "Lino para el calor que viene.", "Luz de tarde, poco texto y precios discretos, como en una página de revista.", "Afiche vertical", 2400, 3200, "#b69575"],
+  ["02", "afiches", "oficina", "Campaña interna de oficina", "Semana sin reuniones", "Esta reunión pudo ser un correo.", "La mesa de reuniones es un sobre con sillas alrededor. Se entiende antes de leer.", "Afiche vertical", 2400, 3200, "#ccae38"],
+  ["13", "impresos", "comida", "Menú de soda", "Soda La Comadre", "Como en la casa, pero sin lavar los platos.", "Toda la carta en una página: desayunos, casados, para picar y para tomar.", "Hoja carta", 2550, 3300, "#bac9b2"],
+  ["12", "impresos", "tiendas", "Volante de supermercado", "Súper La Esquina", "El pinto de toda la semana por ₡9.990", "Nueve ofertas con una razón para llevarlas juntas.", "Hoja carta", 2550, 3300, "#9eafc4"],
+  ["39", "impresos", "casa", "Volante de ferretería", "Don Perno", "Semana del chunche", "Doce herramientas con el nombre que usa la gente: «el de la burbujita», «la de llegar al bombillo».", "Hoja carta", 2550, 3300, "#deb297"],
+  ["06", "impresos", "oficina", "Infografía de compras", "arista", "Una compra, seis pasos", "Un trámite de oficina explicado en una hoja, para pegar al lado de la impresora. Tiene su versión en video.", "Infografía vertical", 2160, 3840, "#cdcee6"],
+  ["08", "impresos", "finanzas", "Informe anual", "semilla", "Informe de gestión 2026", "La portada es un gráfico de barras que echa una hoja. Adentro, los datos se leen de un vistazo.", "Portada y página interior", 3200, 2400, "#a293ac"],
+  ["57", "impresos", "eventos", "Tiquete de cine", "Cine en el Potrero", "Traiga cobija. Nosotros ponemos el susto.", "Un tiquete para una noche de terror al aire libre, con alguien escondido debajo de la cobija.", "Tiquete con talonario", 4400, 2000, "#8e7c6b"],
+  ["34", "impresos", "moda", "Vale de regalo", "Salón Dalia", "Vale por una tarde sin que nadie diga «mamá».", "El regalo que una mamá sí quiere: lavado, corte, manicura y silencio.", "Tarjeta, dos caras", 3200, 2200, "#dd8c83"],
+  ["18", "marca", "comida", "Empaque de café", "Neblina", "Café de altura, tueste medio", "Bolsa de 340 gramos con capas de neblina que suben del verde claro al oscuro.", "Bolsa de 340 g", 2304, 3072, "#839186"],
+  ["50", "marca", "tecnologia", "Caja de envíos", "Colibrí", "Adentro viene un cumpleaños.", "Los íconos de la caja dicen «este lado arriba», «no mojar» y «trae candelas».", "Caja de cartón", 3072, 2304, "#a09c8f"],
+  ["07", "marca", "oficina", "Papelería de empresa", "arista", "Hoja, gafete, tarjetas y sobre", "Un mismo sistema de logotipo, color y tipografía en todo lo que sale de la oficina.", "Juego de papelería", 3200, 2400, "#cccba5"],
+  ["28", "marca", "tiendas", "Bolso de librería", "Librería Polilla", "Un capítulo más y ya.", "Una polilla con alas de libro, dibujada para estampar en tela.", "Bolso de tela", 2304, 3072, "#b08876"],
+  ["19", "marca", "comida", "Tarjeta de cliente frecuente", "Neblina", "El décimo va por la casa.", "Cada café se marca con una cereza sobre una nube.", "Tarjeta, dos caras", 3200, 2000, "#a3b2a8"],
+  ["54", "marca", "turismo", "Colgador de puerta", "Hotel Marea Baja", "No molestar. / Ya pueden pasar.", "Las dos caras del mismo colgador: «Estoy escuchando el mar» y «Me fui a la playa».", "Colgador, dos caras", 3600, 3120, "#b1a28c"],
+  ["09", "marca", "oficina", "Tarjetas de notaría", "Folio", "Notaría y derecho de empresas", "Tarjetas de presentación con un sello de lacre, como las escrituras de antes.", "Tarjeta, dos caras", 3200, 2200, "#c1a5a9"],
+  ["25", "vallas", "finanzas", "Valla de seguros", "Seguros Paraguas", "Ojalá nunca nos llame.", "Cuatro palabras que se leen manejando, con el teléfono a los dos lados del paraguas.", "Valla de carretera", 2922, 1665, "#927e3a"],
+  ["60", "vallas", "causas", "Campaña de seguridad vial", "Vuelva a casa", "Llegue tarde. Pero llegue.", "El mensaje está escrito en una señal de carretera, y la flecha apunta a la casa.", "Valla horizontal", 4800, 2400, "#375e5b"],
+  ["42", "vallas", "casa", "Rotulación de camioneta", "Don Tubo", "¿Fuga? Voy.", "La tubería pintada recorre la camioneta. El mensaje se lee mientras cambia el semáforo.", "Vehículo rotulado", 2024, 1503, "#6d809d"],
+  ["49", "vallas", "tecnologia", "Parada de bus", "rutea", "¿Lleva rato aquí?", "El anuncio de la aplicación está puesto donde la gente espera el bus.", "Panel de parada", 2304, 3072, "#58593b"],
+  ["14", "vallas", "comida", "Pantalla de menú", "Trópico", "Elija por color.", "Un menú para pantalla horizontal: se escoge por color y el precio está arriba de cada fruta.", "Pantalla horizontal", 3840, 2160, "#b68164"],
+  ["48", "vallas", "tecnologia", "Banners de internet", "ráfaga", "Despídase de la ruedita.", "Una misma campaña de fibra óptica en seis medidas, de 970 × 250 a 320 × 50.", "Seis banners", 4410, 2260, "#b0a0e6"],
+  ["26", "vallas", "tiendas", "Correo de Viernes Negro", "baúl", "30% en todo", "La letra más grande es el descuento. La más chiquita admite que solo quería saludar.", "Correo electrónico", 2400, 3600, "#604d52"]
+];
+const GRUPOS = [
+  {"id": "clientes", "nombre": "Trabajos para clientes", "nota": "Videos verticales para dos empresas de Costa Rica.", "alto": 430, "altoC": 232},
+  {"id": "muestras", "nombre": "Videos de muestra", "nota": "Comerciales, reels, explicativos y animación. Cada uno enseña una técnica distinta.", "alto": 268, "altoC": 190},
+  {"id": "redes", "nombre": "Anuncios para redes sociales", "nota": "Publicaciones e historias para 27 marcas inventadas.", "alto": 330, "altoC": 206},
+  {"id": "afiches", "nombre": "Afiches", "nota": "Productos, eventos y campañas.", "alto": 368, "altoC": 206},
+  {"id": "impresos", "nombre": "Impresos", "nota": "Menú, volantes, infografía, informe, tiquetes y vales.", "alto": 330, "altoC": 200},
+  {"id": "marca", "nombre": "Marca y empaque", "nota": "Bolsas, cajas, papelería y tarjetas.", "alto": 300, "altoC": 186},
+  {"id": "vallas", "nombre": "Vallas, pantallas y web", "nota": "Vallas, rotulación, menú digital, banners y correo.", "alto": 250, "altoC": 186}
+];
+const FILTROS = [
+  ["todo", "Todo"],
+  ["clientes", "Clientes"],
+  ["video", "Video"],
+  ["animacion", "Animación y 3D"],
+  ["redes", "Redes"],
+  ["afiches", "Afiches"],
+  ["impresos", "Impresos"],
+  ["marca", "Marca y empaque"],
+  ["vallas", "Vallas y web"]
+];
+const RUBROS = [
+  ["carros", "Carros"],
+  ["casa", "Casa y construcción"],
+  ["causas", "Educación y causas"],
+  ["comida", "Comida y bebida"],
+  ["deporte", "Deporte"],
+  ["eventos", "Eventos"],
+  ["finanzas", "Finanzas y seguros"],
+  ["moda", "Moda y belleza"],
+  ["oficina", "Oficina y empresas"],
+  ["salud", "Salud"],
+  ["tecnologia", "Tecnología y envíos"],
+  ["tiendas", "Tiendas"],
+  ["turismo", "Turismo"]
+];
+const ORIGEN = {"cliente": {"nombre": "Trabajo para cliente", "nota": "Hecho para una empresa real"}, "muestra": {"nombre": "Muestra", "nota": "Marca inventada, hecha con ayuda de inteligencia artificial"}};
+const PASOS = [
+  ["Modelo", "La lata y los granos se construyen en 3D.", 0],
+  ["Luz", "En gris se decide de dónde viene la luz.", 2.4],
+  ["Materiales", "Metal, papel de la etiqueta y café tostado.", 4.8],
+  ["Color", "A la izquierda ya corregido, a la derecha sin corregir.", 7.2],
+  ["Texto", "El titular ocupa el espacio que el plano le dejó.", 9.6],
+  ["Sonido", "Ambiente, granos y música. La onda es la del video.", 11.6]
+];
+const MAPA = [
+  ["Edición de video", [["Cortes al ritmo de la música", "pulso"], ["Subtítulos palabra por palabra", "bujia"], ["Explicativos con voz", "arista"], ["Diseño de sonido", "techos"], ["Video corporativo", "licitaciones"]]],
+  ["Animación y 3D", [["Comerciales en 3D", "neblina"], ["Logotipos en movimiento", "logos"], ["Ilustración animada", "perezoso"], ["Fotos que cobran movimiento", "brasa"], ["Producto animado", "fis-gases"]]],
+  ["Publicidad y contenido", [["Anuncios para redes", "38"], ["Una campaña en varias medidas", "formatos"], ["Titulares con humor", "02"], ["Ofertas y volantes", "12"], ["Campañas de causa", "23"]]],
+  ["Diseño gráfico", [["Identidad y papelería", "07"], ["Empaques", "18"], ["Afiches", "52"], ["Infografías e informes", "08"], ["Vallas y rotulación", "42"]]]
+];
+const PROGRAMAS = [
+  ["Premiere Pro", "Edición y montaje", "premiere-pro.BPnFqOoO_Z1OxBA8.webp"],
+  ["After Effects", "Motion graphics y efectos", "after-effects.BStTmCAd_Z2qqA8T.webp"],
+  ["Photoshop", "Retoque y composición", "photoshop.C8NKWYs4_qz6Gi.webp"],
+  ["Illustrator", "Logotipos e ilustración", "illustrator.CJcq0y4G_1Cs9WE.webp"],
+  ["Blender", "Modelado y animación 3D", "blender.CQM9PjBg_Z1kQVTO.webp"],
+  ["CapCut", "Reels, subtítulos y efectos", "capcut.CissHic3_ZK1rMb.webp"],
+  ["Filmora", "Edición de video", "filmora.BOuQ1mxa_gnu16.webp"]
+];
+const REEL = {"dur": 30, "clips": [{"a": 0, "b": 2, "n": "Neblina", "p": "neblina", "tomas": [[0.0, 1.0, 0, 1], [1.0, 2.0, 1, 0]]}, {"a": 2, "b": 4, "n": "Pulso", "p": "pulso", "tomas": [[2.0, 2.5, 2, 1], [2.5, 3.0, 3, 1], [3.0, 3.5, 4, 1], [3.5, 4.0, 5, 0]]}, {"a": 4, "b": 6, "n": "Brasa", "p": "brasa", "tomas": [[4.0, 5.0, 6, 1], [5.0, 6.0, 7, 0]]}, {"a": 6, "b": 8, "n": "Logotipos", "p": "logos", "tomas": [[6.0, 6.5, 8, 1], [6.5, 7.0, 9, 1], [7.0, 7.5, 10, 1], [7.5, 8.0, 11, 0]]}, {"a": 8, "b": 9, "n": "FIS", "p": "fis-agua", "tomas": [[8.0, 8.5, 12, 1], [8.5, 9.0, 13, 0]]}, {"a": 9, "b": 10, "n": "FIS", "p": "fis-gases", "tomas": [[9.0, 10.0, 14, 0]]}, {"a": 10, "b": 10.5, "n": "Licitaciones", "p": "licitaciones", "tomas": [[10.0, 10.5, 15, 0]]}, {"a": 10.5, "b": 11, "n": "Capacitación", "p": "consultorias", "tomas": [[10.5, 11.0, 16, 0]]}, {"a": 11, "b": 12, "n": "Recursos", "p": "recursos", "tomas": [[11.0, 12.0, 17, 0]]}, {"a": 12, "b": 16, "n": "Techos Firme", "p": "techos", "tomas": [[12.0, 13.0, 18, 1], [13.0, 15.0, 19, 1], [15.0, 16.0, 20, 0]]}, {"a": 16, "b": 18, "n": "Bujía", "p": "bujia", "tomas": [[16.0, 16.5, 21, 1], [16.5, 17.0, 22, 1], [17.0, 18.0, 23, 0]]}, {"a": 18, "b": 20, "n": "Perezoso", "p": "perezoso", "tomas": [[18.0, 20.0, 24, 0]]}, {"a": 20, "b": 21, "n": "arista", "p": "arista", "tomas": [[20.0, 20.25, 25, 1], [20.25, 20.5, 26, 1], [20.5, 20.75, 27, 1], [20.75, 21.0, 28, 0]]}, {"a": 21, "b": 22, "n": "Seis medidas", "p": "formatos", "tomas": [[21.0, 22.0, 29, 0]]}, {"a": 22, "b": 24, "n": "Etapas", "p": "montaje", "tomas": [[22.0, 22.58, 30, 1], [22.58, 23.08, 31, 1], [23.08, 23.56, 32, 1], [23.56, 24.0, 33, 0]]}, {"a": 24, "b": 28.5, "n": "61 anuncios", "texto": "61 anuncios de marcas inventadas", "h": "#redes", "l": "Verlos", "tomas": [[24.0, 24.5, 34, 1], [24.5, 25.0, 35, 1], [25.0, 25.5, 36, 1], [25.5, 26.0, 37, 1], [26.0, 27.25, 38, 0], [27.25, 28.5, 39, 0]]}, {"a": 28.5, "b": 30, "n": "Cierre", "texto": "Ever Jiménez", "h": "#contacto", "l": "Contactarme", "tomas": [[28.5, 30.0, 40, 0]]}], "titulos": [{"a": 0, "b": 1.95, "n": "Reel 2026"}, {"a": 2, "b": 3.5, "n": "Lunes"}, {"a": 3.5, "b": 4, "n": "No existe"}, {"a": 5.1, "b": 6, "n": "Ingredientes"}, {"a": 6, "b": 8, "n": "Logotipos"}, {"a": 8, "b": 12, "n": "Rótulos de cliente"}, {"a": 13, "b": 15, "n": "El gato"}, {"a": 15.2, "b": 16, "n": "Que llueva."}, {"a": 16, "b": 18, "n": "Subtítulos"}, {"a": 18, "b": 20, "n": "Reloj"}, {"a": 20, "b": 21, "n": "1, 2, 3, 4"}, {"a": 21, "b": 22, "n": "Medidas"}, {"a": 23.3, "b": 24, "n": "Se cosecha…"}, {"a": 26.6, "b": 28.5, "n": "Anuncios"}, {"a": 28.6, "b": 30, "n": "Ever"}], "efectos": [{"a": 0, "b": 1.6, "n": "Granos"}, {"a": 2, "b": 2.45, "n": "Golpe"}, {"a": 2.5, "b": 2.95, "n": "Golpe"}, {"a": 3, "b": 3.45, "n": "Golpe"}, {"a": 3.5, "b": 3.98, "n": "Golpe"}, {"a": 4.1, "b": 5, "n": "Capas"}, {"a": 5.1, "b": 6, "n": "Burbujas"}, {"a": 6, "b": 6.18, "n": "Gota"}, {"a": 6.2, "b": 6.5, "n": "Lentes"}, {"a": 6.6, "b": 7, "n": "Moneda"}, {"a": 7.55, "b": 7.95, "n": "Cola"}, {"a": 8, "b": 8.4, "n": "Barrido"}, {"a": 8.5, "b": 8.9, "n": "Barrido"}, {"a": 9, "b": 9.4, "n": "Barrido"}, {"a": 10, "b": 10.4, "n": "Barrido"}, {"a": 10.5, "b": 10.9, "n": "Barrido"}, {"a": 11, "b": 11.4, "n": "Barrido"}, {"a": 12, "b": 13, "n": "Lluvia"}, {"a": 13, "b": 14.95, "n": "Ronroneo"}, {"a": 15, "b": 16, "n": "Tormenta"}, {"a": 16, "b": 16.35, "n": "Freno"}, {"a": 16.6, "b": 17, "n": "Tac, tac"}, {"a": 17.05, "b": 17.3, "n": "Pato"}, {"a": 18.6, "b": 19.95, "n": "Grillos"}, {"a": 20, "b": 21, "n": "Pasos"}, {"a": 21, "b": 22, "n": "Clics"}, {"a": 22.4, "b": 22.8, "n": "Barrido"}, {"a": 22.9, "b": 23.3, "n": "Barrido"}, {"a": 23.36, "b": 23.8, "n": "Barrido"}, {"a": 24, "b": 26, "n": "Palancas"}, {"a": 26, "b": 28.4, "n": "Impacto"}, {"a": 28.5, "b": 29.1, "n": "Pase"}, {"a": 29.1, "b": 30, "n": "Campanas"}], "onda": [44, 46, 45, 46, 44, 49, 46, 44, 42, 40, 38, 36, 35, 35, 33, 31, 30, 31, 31, 31, 37, 40, 36, 30, 31, 33, 34, 29, 29, 31, 32, 31, 30, 30, 28, 28, 24, 21, 18, 15, 93, 77, 75, 45, 61, 53, 61, 57, 20, 6, 81, 66, 61, 43, 42, 38, 36, 37, 15, 2, 91, 72, 78, 54, 64, 67, 74, 75, 21, 7, 95, 76, 82, 58, 67, 74, 79, 78, 19, 2, 91, 79, 78, 48, 68, 57, 23, 65, 79, 79, 90, 65, 73, 48, 32, 47, 53, 54, 52, 51, 78, 71, 64, 35, 49, 39, 23, 64, 76, 75, 89, 45, 64, 47, 35, 54, 66, 69, 64, 64, 91, 80, 37, 29, 55, 55, 27, 63, 80, 77, 93, 66, 78, 51, 33, 50, 54, 55, 56, 57, 87, 70, 35, 40, 53, 56, 23, 67, 81, 83, 94, 71, 81, 46, 32, 62, 67, 65, 63, 63, 88, 56, 64, 56, 54, 54, 26, 50, 60, 62, 86, 62, 65, 46, 32, 66, 68, 69, 67, 67, 87, 58, 65, 58, 56, 55, 23, 57, 68, 66, 94, 72, 61, 48, 31, 56, 56, 57, 54, 51, 86, 72, 71, 52, 37, 39, 24, 66, 80, 80, 98, 59, 57, 43, 33, 45, 53, 55, 50, 49, 93, 59, 55, 36, 30, 36, 23, 57, 66, 69, 87, 52, 47, 39, 33, 50, 62, 64, 61, 64, 83, 67, 62, 37, 39, 32, 25, 25, 23, 22, 20, 18, 17, 16, 15, 13, 12, 12, 11, 7, 0, 0, 20, 25, 26, 25, 23, 20, 30, 32, 29, 29, 24, 24, 31, 29, 29, 25, 24, 22, 31, 31, 31, 28, 27, 26, 31, 32, 29, 28, 28, 27, 33, 32, 31, 30, 28, 27, 25, 23, 92, 94, 47, 37, 64, 74, 83, 86, 86, 84, 94, 89, 92, 81, 86, 88, 76, 65, 34, 31, 90, 67, 73, 50, 57, 53, 25, 68, 78, 78, 91, 59, 71, 51, 32, 55, 69, 69, 65, 64, 90, 73, 73, 42, 57, 59, 27, 50, 57, 54, 87, 52, 55, 45, 32, 58, 69, 69, 65, 63, 90, 84, 48, 33, 55, 49, 20, 20, 19, 40, 50, 46, 46, 42, 39, 80, 80, 78, 79, 79, 100, 78, 56, 44, 55, 52, 26, 40, 41, 40, 52, 45, 41, 39, 38, 60, 62, 58, 66, 73, 83, 52, 65, 55, 51, 51, 24, 68, 85, 83, 100, 76, 69, 49, 34, 63, 66, 67, 64, 62, 88, 57, 68, 60, 61, 58, 26, 62, 74, 73, 99, 74, 63, 46, 32, 64, 65, 67, 68, 68, 90, 72, 71, 51, 35, 38, 26, 67, 79, 80, 100, 52, 50, 37, 32, 56, 64, 64, 62, 65, 86, 66, 67, 48, 41, 48, 29, 46, 50, 54, 84, 57, 50, 41, 32, 49, 61, 65, 60, 60, 89, 82, 51, 26, 47, 47, 17, 55, 65, 65, 88, 70, 74, 44, 29, 59, 64, 66, 66, 68, 94, 75, 48, 27, 40, 46, 18, 48, 57, 57, 56, 55, 54, 22, 16, 72, 75, 73, 74, 73, 100, 75, 75, 50, 65, 55, 26, 61, 75, 77, 91, 67, 71, 48, 33, 63, 77, 82, 78, 79, 87, 84, 43, 36, 55, 49, 24, 74, 89, 89, 100, 76, 86, 51, 34, 66, 71, 74, 75, 73, 100, 73, 73, 55, 45, 74, 79, 86, 84, 86, 100, 73, 69, 43, 48, 42, 41, 40, 41, 38, 37, 37, 40, 42, 42, 41, 42, 37, 36, 33, 34, 33, 32, 29, 28, 24, 20, 19, 19, 18]};
+
+/* ---------- piezas ---------- */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const conMouse = matchMedia('(hover: hover)').matches;
+const ahorra = !!(navigator.connection && navigator.connection.saveData);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+
+const PIEZAS = [
+  ...VIDEOS.map(v => ({...v, video: true, r: v.w / v.h})),
+  ...ANUNCIOS.map(([id, tipo, rubro, que, marca, titular, idea, formato, w, h, color]) => ({
+    id, tipo, rubro, que, marca, titular, idea, formato, w, h, color, r: w / h, origen: 'muestra', tags: [tipo],
+    chica: `./ads/${id}-s.webp`, grande: `./ads/${id}.webp`}))
+];
+const POR_ID = Object.fromEntries(PIEZAS.map(p => [p.id, p]));
+const ICONO_PLAY = '<svg viewBox="0 0 11 11" aria-hidden="true"><path d="M1.500 .8v9.400l8.300-4.700z" fill="currentColor"/></svg>';
+
+/* ---------- galería con filtros ---------- */
+const estado = {tipo: 'todo', rubro: 'todos', abiertos: new Set()};
+const celular = () => innerWidth <= 760;
+const cumple = (p, tipo, rubro) => (tipo === 'todo' || p.tags.includes(tipo)) && (rubro === 'todos' || p.rubro === rubro);
+const propias = l => l.filter(p => p.origen !== 'referencia').length;
+const visibles = () => orden().filter(p => cumple(p, estado.tipo, estado.rubro));
+const orden = () => GRUPOS.flatMap(g => PIEZAS.filter(p => p.tipo === g.id));
+
+function tarjeta(p) {
+  const alt = p.video ? `${p.que}, ${p.marca}. Video de ${mmss(p.dur)}` : `${p.que}, ${p.marca}: ${p.titular}`;
+  return `<a class="pieza" href="#pieza-${p.id}" data-id="${p.id}"><span class="foto" style="aspect-ratio:${p.w}/${p.h};background:${p.color}"><img src="${p.chica}" alt="${esc(alt)}" loading="lazy" decoding="async">${p.video ? `<em>${ICONO_PLAY}${mmss(p.dur)}</em>` : ''}</span><strong>${esc(p.que)}</strong><span>${esc(p.marca)}</span></a>`;
+}
+
+// Filas parejas: reparte las piezas para que cada fila llene el ancho con una altura parecida, sin recortar nada.
+function reparte(razones, ancho, espacio, alto) {
+  const n = razones.length, suma = razones.reduce((a, b) => a + b, 0);
+  const filas = Math.min(n, Math.max(1, Math.round(suma * alto / ancho)));
+  const pre = [0]; razones.forEach(r => pre.push(pre[pre.length - 1] + r));
+  const ideal = suma / filas, costo = [Array(n + 1).fill(Infinity)], corte = [[]]; costo[0][0] = 0;
+  for (let f = 1; f <= filas; f++) {
+    costo[f] = Array(n + 1).fill(Infinity); corte[f] = [];
+    for (let j = f; j <= n; j++) for (let i = f - 1; i < j; i++) {
+      const c = costo[f - 1][i] + (pre[j] - pre[i] - ideal) ** 2;
+      if (c < costo[f][j]) { costo[f][j] = c; corte[f][j] = i; }
+    }
+  }
+  const anchos = Array(n);
+  for (let f = filas, j = n; f > 0; j = corte[f][j], f--) {
+    const i = corte[f][j], h = Math.min(alto * 1.38, (ancho - espacio * (j - i - 1) - .6) / (pre[j] - pre[i]));
+    for (let k = i; k < j; k++) anchos[k] = Math.floor(h * razones[k] * 100) / 100;
+  }
+  return anchos;
+}
+function acomoda() {
+  $$('.rejilla').forEach(re => {
+    const ancho = re.clientWidth, g = GRUPOS.find(x => x.id === re.dataset.g), t = [...re.children];
+    if (!ancho || !t.length) return;
+    const espacio = parseFloat(getComputedStyle(re).columnGap), chico = Math.min(1, .46 + ancho / 2300);
+    const alto = celular() ? g.altoC : g.alto * chico;
+    reparte(t.map(e => POR_ID[e.dataset.id].r), ancho, espacio, alto).forEach((w, i) => { t[i].style.width = w + 'px'; });
+  });
+}
+function pintaGaleria() {
+  const lista = visibles(), solo = estado.tipo !== 'todo' || estado.rubro !== 'todos';
+  $('#galeria').innerHTML = GRUPOS.map(g => {
+    const l = lista.filter(p => p.tipo === g.id);
+    if (!l.length) return '';
+    const corta = !solo && celular() && l.length > 8 && !estado.abiertos.has(g.id);
+    return `<section class="grupo" aria-labelledby="g-${g.id}"><header><h3 id="g-${g.id}">${g.nombre}</h3><p>${g.nota}</p></header><div class="rejilla" data-g="${g.id}">${(corta ? l.slice(0, 6) : l).map(tarjeta).join('')}</div>${corta ? `<button class="boton negro mas" type="button" data-mas="${g.id}">Ver las ${l.length} piezas</button>` : ''}</section>`;
+  }).join('') || `<div class="vacio"><p>Todavía no hay piezas de este tipo para ese rubro.</p><button class="boton negro" type="button" data-limpia>Ver todos los trabajos</button></div>`;
+  const n = propias(lista), ref = lista.length - n, dice = [n && `${n} ${n === 1 ? 'pieza' : 'piezas'}`, ref && `${ref} ${ref === 1 ? 'referencia' : 'referencias'}`].filter(Boolean).join(' y ') || 'Sin piezas';
+  $('#cuenta').innerHTML = `${dice}${solo ? ' <button type="button" data-limpia>Quitar filtros</button>' : ''}`;
+  $$('#chips .chip').forEach(b => {
+    const l = PIEZAS.filter(p => cumple(p, b.dataset.t, estado.rubro)), n = b.dataset.t === 'referencias' ? l.length : propias(l), si = b.dataset.t === estado.tipo;
+    b.setAttribute('aria-pressed', si); b.querySelector('span').textContent = n; b.disabled = !n && !si;
+  });
+  $('#rubro').value = estado.rubro;
+  acomoda(); vigila();
+}
+function filtra(tipo, rubro, sube = true) {
+  estado.tipo = tipo; estado.rubro = rubro; pintaGaleria();
+  const b = $(`#chips [data-t="${tipo}"]`), c = $('#chips');
+  if (b && c.scrollWidth > c.clientWidth) c.scrollTo({left: b.offsetLeft - c.clientWidth / 2 + b.offsetWidth / 2, behavior: quieto ? 'auto' : 'smooth'});
+  // Si ya se había bajado por la galería, vuelve al inicio de los resultados.
+  if (sube) { const y = $('.resumen').getBoundingClientRect().top + scrollY - $('#filtros').offsetHeight - (innerWidth >= 1000 ? 64 : 0); if (scrollY > y) scrollTo({top: y, behavior: 'instant'}); }
+}
+$('#chips').innerHTML = FILTROS.map(([id, n]) => `<button class="chip" type="button" data-t="${id}" aria-pressed="false">${n}<span></span></button>`).join('');
+$('#rubro').innerHTML = `<option value="todos">Todos</option>` + RUBROS.map(([id, n]) => `<option value="${id}">${n} (${PIEZAS.filter(p => p.rubro === id).length})</option>`).join('');
+$('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { filtra(b.dataset.t, estado.rubro); anota('#' + (b.dataset.t === 'todo' ? 'trabajos' : b.dataset.t)); } });
+$('#rubro').addEventListener('change', e => filtra(estado.tipo, e.target.value));
+$('.obra').addEventListener('click', e => {
+  const m = e.target.closest('[data-mas]');
+  if (m) { estado.abiertos.add(m.dataset.mas); const g = GRUPOS.find(x => x.id === m.dataset.mas), re = m.previousElementSibling; re.innerHTML = visibles().filter(p => p.tipo === g.id).map(tarjeta).join(''); m.remove(); acomoda(); vigila(); re.children[6]?.focus({preventScroll: true}); }
+  if (e.target.closest('[data-limpia]')) { filtra('todo', 'todos'); anota('#trabajos'); }
+});
+let anchoAntes = innerWidth;
+addEventListener('resize', () => { if (innerWidth === anchoAntes) return; const cambia = (anchoAntes <= 760) !== celular(); anchoAntes = innerWidth; cambia ? pintaGaleria() : acomoda(); armaLinea(); });
+
+/* los videos de la galería se mueven al pasar el mouse; en el celular, al quedar en el centro */
+function mueve(a) {
+  const p = POR_ID[a.dataset.id]; if (!p || !p.previa || quieto || ahorra) return;
+  let v = a.querySelector('video');
+  if (!v) { v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.src = p.previa; v.setAttribute('aria-hidden', 'true'); v.addEventListener('playing', () => v.classList.add('si')); a.querySelector('.foto').insertBefore(v, a.querySelector('em')); }
+  v.play().catch(() => {});
+}
+function frena(a) { const v = a.querySelector('video'); if (v) { v.pause(); v.classList.remove('si'); } }
+let ojo;
+function vigila() {
+  if (conMouse || !('IntersectionObserver' in window)) return;
+  ojo?.disconnect();
+  const avisa = es => es.forEach(e => e.isIntersecting ? mueve(e.target) : frena(e.target)), op = {rootMargin: '-28% 0px -28% 0px', threshold: .55};
+  try { ojo = new IntersectionObserver(avisa, {...op, root: document}); } catch (e) { ojo = new IntersectionObserver(avisa, op); } // con root, el margen también vale dentro de un marco
+  $$('.pieza').forEach(a => POR_ID[a.dataset.id].video && ojo.observe(a));
+}
+if (conMouse) {
+  $('#galeria').addEventListener('mouseover', e => { const a = e.target.closest('.pieza'); if (a && !a.contains(e.relatedTarget)) mueve(a); });
+  $('#galeria').addEventListener('mouseout', e => { const a = e.target.closest('.pieza'); if (a && !a.contains(e.relatedTarget)) frena(a); });
+}
+
+/* ---------- visor ---------- */
+const visor = $('#visor'), media = $('#v-media');
+let actual = null, serie = [], desde = null, abriendo = false, abiertoEn = 0;
+const repone = modo => { try { history.scrollRestoration = modo; } catch {} };
+const anota = (h, modo = 'replaceState', dato = null) => { try { history[modo](dato, '', h); return true; } catch (e) { return false; } };
+function muestra(id) {
+  const p = POR_ID[id]; actual = id; media.classList.remove('grande');
+  media.querySelector('video')?.pause();
+  if (p.video) {
+    media.innerHTML = `<video src="${p.mp4}" poster="${p.grande}" controls playsinline autoplay ${p.dur < 20 ? 'loop' : ''}></video>`;
+    const v = media.firstElementChild; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+  } else {
+    media.innerHTML = `<img src="${p.chica}" width="${p.w}" height="${p.h}" alt="${esc(p.que + ', ' + p.marca + ': ' + p.titular)}">`;
+    const i = media.firstElementChild, g = new Image(); g.src = p.grande; g.decode().then(() => { if (actual === id) i.src = p.grande; }).catch(() => { i.src = p.grande; });
+  }
+  const o = ORIGEN[p.origen], n = serie.indexOf(id);
+  $('#v-tipo').textContent = o.nombre; $('#v-tipo').classList.toggle('real', p.origen === 'cliente');
+  $('#v-t').textContent = p.titular || p.que; $('#v-marca').textContent = p.titular && p.titular !== p.que ? `${p.que}, ${p.marca}` : p.marca;
+  $('#v-idea').textContent = p.idea; $('#v-hice').innerHTML = (p.hice || []).map(x => `<li>${esc(x)}</li>`).join(''); $('#v-hice').hidden = !p.hice;
+  $('#v-datos').innerHTML = [['Formato', p.formato], p.video ? ['Duración', mmss(p.dur)] : ['Tamaño', `${p.w} × ${p.h} px`], ['Rubro', (RUBROS.find(r => r[0] === p.rubro) || [])[1]], ['Origen', o.nota]].filter(x => x[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
+  $('#v-n').textContent = `${n + 1} de ${serie.length}`; $('.v-info').scrollTop = 0;
+  const s = POR_ID[serie[(n + 1) % serie.length]]; if (s && !s.video) new Image().src = s.grande;
+}
+function abre(id, origen) {
+  if (!POR_ID[id]) return;
+  serie = visibles().map(p => p.id); if (!serie.includes(id)) serie = orden().map(p => p.id);
+  if (visor.open) return muestra(id);
+  abriendo = true; abiertoEn = performance.now();
+  desde = origen || null; reel.pausaPor('visor'); $('#montaje').pause(); $$('.pieza video').forEach(v => v.pause());
+  const foto = origen?.querySelector('.foto, img'), listo = () => { if (!abriendo) return; abriendo = false; muestra(id); if (!visor.open) visor.showModal(); document.documentElement.style.overflow = 'hidden'; $('#v-t').focus({preventScroll: true}); };
+  if (foto && document.startViewTransition && !quieto) {
+    foto.style.viewTransitionName = 'pieza';
+    const vt = document.startViewTransition(() => { foto.style.viewTransitionName = ''; listo(); if (media.firstElementChild) media.firstElementChild.style.viewTransitionName = 'pieza'; });
+    vt.finished.finally(() => { if (media.firstElementChild) media.firstElementChild.style.viewTransitionName = ''; });
+  } else listo();
+}
+// Si se vuelve atrás antes de que el visor alcance a abrir, ya no se abre.
+function cierra() { if (abriendo) { abriendo = false; repone('auto'); reel.siguePor('visor'); } if (visor.open) visor.close(); }
+visor.addEventListener('close', () => {
+  media.innerHTML = ''; document.documentElement.style.overflow = ''; reel.siguePor('visor');
+  const sel = `.pieza[data-id="${actual}"]`, antes = desde; actual = null;
+  const lleva = () => { if (visor.open) return; repone('auto'); const a = $(sel) || antes; a?.focus({preventScroll: true}); if (a && a !== antes) a.scrollIntoView({block: 'center', behavior: 'instant'}); };
+  if (history.state && history.state.pieza) {
+    // Volver atrás toma un momento: la pieza vista se busca después de eso.
+    let ya = false; const luego = () => { if (!ya) { ya = true; setTimeout(lleva, 40); } };
+    addEventListener('popstate', luego, {once: true}); setTimeout(luego, 400); history.back();
+  } else { if (location.hash.startsWith('#pieza-')) anota('#trabajos'); lleva(); }
+});
+function pasa(d) { const n = serie.indexOf(actual), id = serie[(n + d + serie.length) % serie.length]; muestra(id); anota('#pieza-' + id, 'replaceState', history.state); }
+$('#v-ant').onclick = () => pasa(-1); $('#v-sig').onclick = () => pasa(1); $('#v-x').onclick = cierra;
+media.addEventListener('click', e => {
+  if (performance.now() - abiertoEn < 500) return; // el segundo clic de quien abre con doble clic
+  if (e.target.tagName === 'IMG') { const r = e.target.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height, g = media.classList.toggle('grande'); if (g) media.scrollTo(e.target.offsetWidth * x - media.clientWidth / 2, e.target.offsetHeight * y - media.clientHeight / 2); }
+  else if (e.target === media) cierra();
+});
+visor.addEventListener('keydown', e => { if (e.target.tagName === 'VIDEO') return; if (e.key === 'ArrowRight') { e.preventDefault(); pasa(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); pasa(-1); } });
+let toque = null;
+media.addEventListener('touchstart', e => { toque = e.touches.length === 1 && !media.classList.contains('grande') ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, {passive: true});
+media.addEventListener('touchend', e => { if (!toque || (e.target.tagName === 'VIDEO' && e.changedTouches[0].clientY > e.target.getBoundingClientRect().bottom - 70)) return; const dx = e.changedTouches[0].clientX - toque[0], dy = e.changedTouches[0].clientY - toque[1]; if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.6) pasa(dx < 0 ? 1 : -1); toque = null; });
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#pieza-"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault(); if (abriendo || visor.open) return;
+  const id = a.getAttribute('href').slice(7); repone('manual'); anota('#pieza-' + id, 'pushState', {pieza: id}); abre(id, a);
+});
+
+/* enlaces directos: #video, #redes, #pieza-38… */
+function sigueEnlace() {
+  const h = location.hash.slice(1);
+  if (h.startsWith('pieza-')) return POR_ID[h.slice(6)] ? abre(h.slice(6)) : undefined;
+  cierra();
+  if (h !== estado.tipo && FILTROS.some(f => f[0] === h && h !== 'todo')) { filtra(h, 'todos', false); $('#trabajos').scrollIntoView(); }
+}
+addEventListener('popstate', sigueEnlace); addEventListener('hashchange', sigueEnlace);
+
+/* ---------- mesa de edición: el reel y su línea de tiempo ---------- */
+const I = {
+  play: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.500v17l14-8.500z" fill="currentColor"/></svg>',
+  pausa: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 3h4v16H5zM13 3h4v16h-4z" fill="currentColor"/></svg>',
+  si: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 8v6h4l5 4.500v-15L7 8zM15 7.500a5 5 0 0 1 0 7M17.500 4.800a9 9 0 0 1 0 12.400" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>',
+  no: '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 8v6h4l5 4.500v-15L7 8zM15.500 8.500l5 5M20.500 8.500l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'
+};
+const vid = $('#reel'), linea = $('#linea'), carrete = $('#carrete'), largo = $('#largo'), D = REEL.dur;
+const reel = {
+  pausas: new Set(), quiere: !quieto,
+  pausaPor(m) { this.pausas.add(m); vid.pause(); },
+  siguePor(m) { this.pausas.delete(m); if (this.quiere && !this.pausas.size) this.corre(); },
+  // El botón grande sale solo si de verdad quedó en pausa, como en un celular con ahorro de batería.
+  corre() { this.quiere = true; const p = vid.play(); if (p) p.catch(() => setTimeout(() => { if (vid.paused && this.quiere && !this.pausas.size) $('#gran').hidden = false; }, 500)); },
+  para() { this.quiere = false; vid.pause(); }
+};
+const tira = () => celular();
+function armaLinea() {
+  const px = tira() ? 46 : 0; largo.style.width = px ? D * px + 'px' : '';
+  const pc = t => (t / D * 100).toFixed(4) + '%', bloque = c => `<div class="clip" style="left:${pc(c.a)};width:${pc(c.b - c.a)}">`;
+  const paso = tira() ? 2 : innerWidth < 1200 ? 5 : 3, marcas = []; for (let s = 0; s <= D + .01; s += paso) marcas.push(s);
+  largo.innerHTML = `<div class="pista regla">${marcas.map(s => `<i style="left:${pc(s)}">${mmss(s)}</i>`).join('')}</div>`
+    + `<div class="pista pt">${REEL.titulos.map(c => bloque(c) + esc(c.n) + '</div>').join('')}</div>`
+    + `<div class="pista pv">${REEL.clips.map(c => bloque(c) + c.tomas.map(([a, b, k, corte]) => `<s${corte ? ' class="corte"' : ''} style="left:${((a - c.a) / (c.b - c.a) * 100).toFixed(2)}%;width:${((b - a) / (c.b - c.a) * 100).toFixed(2)}%;--k:${k}"></s>`).join('') + `<b>${esc(c.n)}</b></div>`).join('')}</div>`
+    + `<div class="pista pm"><canvas></canvas></div>`
+    + `<div class="pista pe">${REEL.efectos.map(c => bloque(c) + esc(c.n) + '</div>').join('')}</div>`;
+  // El nombre se queda solo si cabe entero en su bloque.
+  const regla = document.createRange(), mide = e => { regla.selectNodeContents(e); return regla.getBoundingClientRect().width; };
+  [...largo.querySelectorAll('.pt .clip, .pe .clip, .pv b')].map(e => [e, e.tagName === 'B' ? mide(e) + 15 > e.parentElement.clientWidth : mide(e) + 17 > e.clientWidth]).forEach(([e, sobra]) => { if (sobra) e.tagName === 'B' ? e.remove() : e.textContent = ''; });
+  const cv = largo.querySelector('canvas'), w = cv.clientWidth, h = cv.clientHeight, dpr = Math.min(2, devicePixelRatio || 1); cv.width = w * dpr; cv.height = h * dpr;
+  const c = cv.getContext('2d'); c.scale(dpr, dpr); c.fillStyle = '#c9c9cf'; const n = Math.floor(w / 3);
+  for (let i = 0; i < n; i++) { const v = REEL.onda[Math.floor(i / n * REEL.onda.length)] / 100, a = Math.max(1.5, v * (h - 6)); c.fillRect(i * 3, (h - a) / 2, 2, a); }
+  vaClip = null; marca(true);
+}
+let vaClip = null, arrastra = false, sueltaTira = 0, meta = null;
+function marca(fuerza) {
+  const t = Math.min(D, vid.currentTime || 0), k = REEL.clips.findIndex(c => t < c.b - .001), c = REEL.clips[k < 0 ? REEL.clips.length - 1 : k];
+  if (tira()) { if (!arrastra) carrete.scrollLeft = t / D * largo.offsetWidth; } else $('#aguja').style.setProperty('--t', t / D);
+  const s = mmss(t); if ($('#tc').textContent !== s) { $('#tc').textContent = s; carrete.setAttribute('aria-valuenow', Math.round(t)); }
+  if (c !== vaClip || fuerza) {
+    vaClip = c; [...largo.querySelectorAll('.pv .clip')].forEach((e, i) => e.classList.toggle('va', REEL.clips[i] === c));
+    const p = POR_ID[c.p]; $('#ahora').textContent = p ? `${p.que}, ${p.marca}` : c.texto; carrete.setAttribute('aria-valuetext', `${s}, ${p ? p.que : c.texto}`);
+    const a = $('#abrir'); a.href = p ? '#pieza-' + c.p : c.h; a.textContent = p ? 'Ver esta pieza' : c.l;
+  }
+}
+function cuadro() { marca(); if (!vid.paused) requestAnimationFrame(cuadro); }
+// Al arrastrar se pide un cuadro nuevo solo cuando el anterior ya se pintó.
+function lleva(t) { meta = Math.max(0, Math.min(D - .03, t)); if (!vid.seeking) { vid.currentTime = meta; meta = null; } }
+vid.addEventListener('seeked', () => { if (meta !== null) { vid.currentTime = meta; meta = null; } marca(); });
+vid.addEventListener('play', () => { $('#gran').hidden = true; $('#play').innerHTML = I.pausa; $('#play').setAttribute('aria-label', 'Pausar'); requestAnimationFrame(cuadro); });
+vid.addEventListener('pause', () => { $('#play').innerHTML = I.play; $('#play').setAttribute('aria-label', 'Reproducir'); marca(); });
+const alterna = () => vid.paused ? reel.corre() : reel.para();
+$('#play').onclick = alterna; vid.onclick = alterna; $('#gran').onclick = () => reel.corre();
+function sonido(si) { vid.muted = !si; $('#son').innerHTML = (si ? I.si : I.no) + (si ? 'Con sonido' : 'Activar sonido'); $('#son').setAttribute('aria-pressed', si); }
+$('#son').onclick = () => { const si = vid.muted; sonido(si); if (si) { if (vid.paused) reel.corre(); else vid.play().catch(() => {}); } };
+const enX = e => { const r = largo.getBoundingClientRect(); return (e.clientX - r.left) / r.width * D; };
+carrete.addEventListener('pointerdown', e => { if (tira() || e.button) return; arrastra = true; carrete.setPointerCapture(e.pointerId); vid.pause(); lleva(enX(e)); });
+carrete.addEventListener('pointermove', e => { if (arrastra && !tira()) lleva(enX(e)); });
+const suelta = () => { if (!arrastra || tira()) return; arrastra = false; if (reel.quiere) reel.corre(); };
+carrete.addEventListener('pointerup', suelta); carrete.addEventListener('pointercancel', suelta);
+// En el celular se desliza la tira, como en CapCut.
+const fin = () => { arrastra = false; if (reel.quiere && !reel.pausas.size) reel.corre(); };
+carrete.addEventListener('touchstart', () => { if (!tira()) return; arrastra = true; vid.pause(); clearTimeout(sueltaTira); }, {passive: true});
+carrete.addEventListener('touchend', () => { if (tira()) { clearTimeout(sueltaTira); sueltaTira = setTimeout(fin, 260); } });
+carrete.addEventListener('wheel', e => { if (!tira() || Math.abs(e.deltaX) < Math.abs(e.deltaY)) return; arrastra = true; vid.pause(); clearTimeout(sueltaTira); sueltaTira = setTimeout(fin, 260); }, {passive: true});
+carrete.addEventListener('scroll', () => { if (!arrastra || !tira()) return; lleva(carrete.scrollLeft / largo.offsetWidth * D); clearTimeout(sueltaTira); sueltaTira = setTimeout(fin, 260); }, {passive: true});
+carrete.addEventListener('keydown', e => {
+  const t = vid.currentTime, i = REEL.clips.findIndex(c => t < c.b - .02), sal = {ArrowRight: t + 1, ArrowLeft: t - 1, Home: 0, End: D - .1, PageDown: (REEL.clips[i + 1] || REEL.clips[0]).a + .02, PageUp: (REEL.clips[i - 1] || REEL.clips[0]).a + .02}[e.key];
+  if (sal !== undefined) { e.preventDefault(); lleva(sal); } else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); alterna(); }
+});
+carrete.setAttribute('aria-valuemax', Math.round(D)); $('#tt').textContent = mmss(D);
+(function cargaReel() {
+  const src = innerWidth < 700 || ahorra ? './v/reel-360.mp4' : './v/reel.mp4'; sonido(false); $('#play').innerHTML = I.play; $('#play').setAttribute('aria-label', 'Reproducir');
+  vid.src = src;
+  // Si el servidor no deja saltar dentro del archivo, se baja completo y se usa desde la memoria.
+  vid.addEventListener('loadeddata', async () => {
+    if (vid.seekable.length && vid.seekable.end(0) > D - 1) return;
+    try { const b = await (await fetch(src)).blob(), t = vid.currentTime; vid.src = URL.createObjectURL(b); vid.currentTime = t; if (reel.quiere && !reel.pausas.size) reel.corre(); } catch (e) {}
+  }, {once: true});
+  if (quieto) $('#gran').hidden = false; else reel.corre();
+})();
+// La posición se mide aquí mismo: dentro de un marco ajeno, el observador de visibilidad puede avisar tarde y dejar el reel en pausa.
+let lejos = null;
+function revisaMesa() {
+  $('.tope').classList.toggle('arriba', $('h1').getBoundingClientRect().bottom > 60);
+  const f = $('.mesa').getBoundingClientRect().bottom < 70; if (f === lejos) return;
+  lejos = f; f ? reel.pausaPor('lejos') : reel.siguePor('lejos');
+}
+addEventListener('scroll', revisaMesa, {passive: true}); addEventListener('resize', revisaMesa); revisaMesa();
+const despierta = () => { if (!document.hidden && reel.quiere && !reel.pausas.size && vid.paused) reel.corre(); };
+document.addEventListener('visibilitychange', despierta); addEventListener('pageshow', despierta); addEventListener('focus', despierta);
+
+/* ---------- proceso, habilidades, programas y contacto ---------- */
+const mon = $('#montaje');
+$('#pasos').innerHTML = PASOS.map(([n, d], i) => `<li><button type="button" data-i="${i}"><b>${n}</b><span>${d}</span></button></li>`).join('');
+$('#pasos').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const ir = () => { mon.currentTime = PASOS[b.dataset.i][2] + .02; mon.play().catch(() => {}); }; mon.readyState ? ir() : (mon.addEventListener('loadedmetadata', ir, {once: true}), mon.load()); });
+const paso = () => { const t = mon.currentTime; let k = 0; PASOS.forEach((p, i) => { if (t >= p[2] - .01) k = i; }); $$('#pasos button').forEach((b, i) => b.setAttribute('aria-current', i === k)); };
+mon.addEventListener('timeupdate', paso); mon.addEventListener('seeked', paso); mon.addEventListener('play', () => { reel.pausaPor('montaje'); $('#gran-m').hidden = true; }); mon.addEventListener('pause', () => { reel.siguePor('montaje'); $('#gran-m').hidden = false; }); paso();
+const alternaMon = () => mon.paused ? mon.play().catch(() => {}) : mon.pause(); mon.onclick = alternaMon; $('#gran-m').onclick = alternaMon;
+
+$('#mapa').innerHTML = MAPA.map(([t, l]) => `<div><h3>${t}</h3>${l.map(([n, id]) => { const p = POR_ID[id]; return `<a href="#pieza-${id}"><img src="${p.chica}" alt="" loading="lazy" decoding="async"><span><strong>${n}</strong><span>${esc(p.marca)}</span></span></a>`; }).join('')}</div>`).join('');
+$('#programas-l').innerHTML = PROGRAMAS.map(([n, u, f]) => `<li><i><img src="./assets/${f}" alt="" loading="lazy"></i><span><strong>${n}</strong><span>${u}</span></span></li>`).join('');
+$('#apps').innerHTML = PROGRAMAS.map(([n, , f]) => `<img src="./assets/${f}" alt="${n}" title="${n}" width="30" height="30">`).join('');
+$$('[data-copia]').forEach(b => { const antes = b.textContent; b.addEventListener('click', async () => {
+  let bien = true; try { await navigator.clipboard.writeText(b.dataset.copia); } catch (e) { bien = false; const s = getSelection(), r = document.createRange(); r.selectNodeContents(b.closest('.via').querySelector('p')); s.removeAllRanges(); s.addRange(r); }
+  b.textContent = bien ? 'Copiado' : 'Seleccionado'; $('#copiado').textContent = bien ? 'Copiado' : 'Texto seleccionado'; setTimeout(() => { b.textContent = antes; }, 1800);
+}); });
+
+pintaGaleria(); armaLinea(); sigueEnlace();
+document.fonts?.ready.then(armaLinea);
+}
+</script>
+</body>
+</html>
