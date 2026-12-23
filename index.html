@@ -932,7 +932,8 @@ function muestra(id) {
   media.querySelector('video')?.pause();
   if (p.video) {
     media.innerHTML = `<video src="${p.mp4}" poster="${p.grande}" controls playsinline autoplay ${p.dur < 20 ? 'loop' : ''}></video>`;
-    const v = media.firstElementChild; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+    const v = media.firstElementChild, suena = () => v.play().catch(e => { if (e.name === 'NotAllowedError') { v.muted = true; v.play().catch(() => {}); } });
+    v.addEventListener('error', () => { if (v.isConnected) { v.src = p.mp4 + '?2'; suena(); } }, {once: true}); suena(); // si falla la carga, se pide otra vez
   } else {
     media.innerHTML = `<img src="${p.chica}" width="${p.w}" height="${p.h}" alt="${esc(p.que + ', ' + p.marca + ': ' + p.titular)}">`;
     const i = media.firstElementChild, g = new Image(); g.src = p.grande; g.decode().then(() => { if (actual === id) i.src = p.grande; }).catch(() => { i.src = p.grande; });
@@ -950,7 +951,7 @@ function muestra(id) {
 function abre(id, origen) {
   if (!POR_ID[id]) return;
   serie = visibles().map(p => p.id); if (!serie.includes(id)) serie = orden().map(p => p.id);
-  if (visor.open) return muestra(id);
+  if (visor.open) return actual === id ? undefined : muestra(id); // el navegador avisa dos veces del mismo enlace
   abriendo = true; abiertoEn = performance.now();
   desde = origen || null; reel.pausaPor('visor'); $('#montaje').pause(); $$('.pieza video').forEach(v => v.pause());
   const foto = origen?.querySelector('.foto, img'), listo = () => { if (!abriendo) return; abriendo = false; muestra(id); if (!visor.open) visor.showModal(); document.documentElement.style.overflow = 'hidden'; $('#v-t').focus({preventScroll: true}); };
